@@ -1,0 +1,292 @@
+{
+  "voice": "de_DE-kerstin-low",
+  "media": {
+    "miami": {
+      "file": "studio-assets/miami.jpg",
+      "width": 1280,
+      "height": 812
+    },
+    "miami2": {
+      "file": "studio-assets/miami2.jpg",
+      "width": 1920,
+      "height": 473
+    },
+    "trump": {
+      "file": "studio-assets/trump.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "eu": {
+      "file": "studio-assets/eu.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    "train": {
+      "file": "studio-assets/train.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "train2": {
+      "file": "studio-assets/train2.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "berlin": {
+      "file": "studio-assets/berlin.jpg",
+      "width": 1280,
+      "height": 780
+    },
+    "rack": {
+      "file": "studio-assets/rack.jpg",
+      "width": 957,
+      "height": 1440
+    },
+    "exchange": {
+      "file": "studio-assets/exchange.jpg",
+      "width": 1280,
+      "height": 607
+    },
+    "ecb": {
+      "file": "studio-assets/ecb.jpg",
+      "width": 840,
+      "height": 1440
+    },
+    "ha": {
+      "file": "studio-assets/ha.jpg",
+      "width": 1280,
+      "height": 740
+    },
+    "milky": {
+      "file": "studio-assets/milky.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "orion": {
+      "file": "studio-assets/orion.jpg",
+      "width": 960,
+      "height": 539
+    },
+    "roman": {
+      "file": "studio-assets/roman.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "imap": {
+      "file": "studio-assets/imap.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "imap2": {
+      "file": "studio-assets/imap2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "inflation": {
+      "file": "studio-assets/inflation.jpg",
+      "width": 1000,
+      "height": 668
+    }
+  },
+  "scenes": [
+    {
+      "audio": "studio-assets/speech-00.mp3",
+      "duration": 28.32,
+      "photos": [
+        "miami",
+        "train",
+        "milky"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-01.mp3",
+      "duration": 37.76,
+      "photos": [
+        "miami",
+        "miami2"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-02.mp3",
+      "duration": 32.464,
+      "photos": [
+        "trump",
+        "miami"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-03.mp3",
+      "duration": 28.72,
+      "photos": [
+        "eu"
+      ],
+      "video": "studio-assets/video-03.mp4"
+    },
+    {
+      "audio": "studio-assets/speech-04.mp3",
+      "duration": 35.104,
+      "photos": [
+        "train",
+        "train2"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-05.mp3",
+      "duration": 31.904,
+      "photos": [
+        "berlin"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-06.mp3",
+      "duration": 38.416,
+      "photos": [
+        "rack"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-07.mp3",
+      "duration": 42.176,
+      "photos": [
+        "rack"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-08.mp3",
+      "duration": 31.232,
+      "photos": [
+        "exchange"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-09.mp3",
+      "duration": 23.392,
+      "photos": [
+        "exchange",
+        "ecb"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-10.mp3",
+      "duration": 35.36,
+      "photos": [
+        "exchange",
+        "ecb"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-11.mp3",
+      "duration": 30.992,
+      "photos": [
+        "ecb"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-12.mp3",
+      "duration": 38.672,
+      "photos": [
+        "ecb",
+        "exchange"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-13.mp3",
+      "duration": 42.032,
+      "photos": [
+        "ha"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-14.mp3",
+      "duration": 36.864,
+      "photos": [
+        "ha"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-15.mp3",
+      "duration": 26.976,
+      "photos": [
+        "imap",
+        "imap2"
+      ],
+      "video": "studio-assets/video-15.mp4"
+    },
+    {
+      "audio": "studio-assets/speech-16.mp3",
+      "duration": 35.888,
+      "photos": [
+        "imap2",
+        "imap"
+      ],
+      "video": "studio-assets/video-16.mp4"
+    },
+    {
+      "audio": "studio-assets/speech-17.mp3",
+      "duration": 32.288,
+      "photos": [
+        "roman",
+        "milky"
+      ],
+      "video": "studio-assets/video-17.mp4"
+    },
+    {
+      "audio": "studio-assets/speech-18.mp3",
+      "duration": 33.296,
+      "photos": [
+        "milky",
+        "roman"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-19.mp3",
+      "duration": 32.848,
+      "photos": [
+        "orion"
+      ]
+    },
+    {
+      "audio": "studio-assets/speech-20.mp3",
+      "duration": 30.128,
+      "photos": [
+        "ecb",
+        "miami"
+      ]
+    }
+  ],
+  "screenshots": {
+    "ha-news": {
+      "file": "studio-assets/ha-news.png",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "credit": "Home Assistant · Original-Website, Überschriftenausschnitt · CC BY-NC-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "scenes": [
+        "Home Assistant: Sicherheitsupdate"
+      ]
+    },
+    "nasa-news": {
+      "file": "studio-assets/nasa-news.png",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "credit": "NASA · Original-Pressemitteilung, Überschriftenausschnitt",
+      "license": "NASA / public domain",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "scenes": [
+        "Roman: Sieben erste Bilder",
+        "Das Zentrum der Milchstraße",
+        "Orionnebel in neuer Detailtiefe"
+      ]
+    },
+    "eurostat-news": {
+      "file": "studio-assets/eurostat-news.png",
+      "title": "Euro area annual inflation down to 3.7%",
+      "credit": "Eurostat · Original-Webseitenüberschrift · CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "scenes": [
+        "Inflation im Euroraum"
+      ]
+    }
+  },
+  "errors": [],
+  "duration": 704.832
+}
