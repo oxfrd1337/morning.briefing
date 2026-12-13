@@ -2,102 +2,117 @@
   "date": "13.12.2026",
   "media": {
     "miami": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Miami%2C_Florida%2C_Skyline.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami%2C_Florida%2C_Skyline.jpg/1280px-Miami%2C_Florida%2C_Skyline.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Miami%2C_Florida%2C_Skyline.jpg",
       "credit": "Wilfredor · Miami, Archivfoto 2025",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Miami%2C_Florida%2C_Skyline.jpg"
     },
     "miami2": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Miami_Late_Afternoon_Skyline_2026.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Miami_Late_Afternoon_Skyline_2026.jpg/3840px-Miami_Late_Afternoon_Skyline_2026.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Miami_Late_Afternoon_Skyline_2026.jpg",
       "credit": "Euthman · Miami, März 2026 · Archivfoto",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "width": 1920
+      "width": 3840,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Miami_Late_Afternoon_Skyline_2026.jpg"
     },
     "trump": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg/1280px-P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
-      "credit": "White House · Treffen in Alaska, 15.08.2025 · Archivfoto",
+      "credit": "Official White House Photo / Daniel Torok · Alaska, 15.08.2025 · Archivfoto",
       "license": "US government / public domain",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg"
     },
     "eu": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Berlaymont_building_in_Brussels.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Berlaymont_building_in_Brussels.jpg/1280px-Berlaymont_building_in_Brussels.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
-      "credit": "Stella Vogt / Pixabay · EU-Kommission, Ortsbild",
+      "credit": "almathias / Pixabay · EU-Kommission, Ortsbild 2016",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Berlaymont_building_in_Brussels.jpg"
     },
     "train": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/ICE_4_Mannheim_Handelshafen_Jungbusch.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/ICE_4_Mannheim_Handelshafen_Jungbusch.jpg/1280px-ICE_4_Mannheim_Handelshafen_Jungbusch.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:ICE_4_Mannheim_Handelshafen_Jungbusch.jpg",
       "credit": "Hubert Berberich · ICE 4 in Mannheim, Juli 2025 · Archivfoto",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/ICE_4_Mannheim_Handelshafen_Jungbusch.jpg"
     },
     "train2": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg/1280px-ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg",
       "credit": "4300streetcar · München Hbf, Mai 2025 · Archivfoto",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg"
     },
     "berlin": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Berlin-Reichstag-52-2022-gje.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Berlin-Reichstag-52-2022-gje.jpg/1280px-Berlin-Reichstag-52-2022-gje.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Berlin-Reichstag-52-2022-gje.jpg",
-      "credit": "Wikimedia Commons / gje · Reichstag 2022 · Ortsbild",
+      "credit": "Gerd Eichmann · Reichstag 2022 · Ortsbild",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Berlin-Reichstag-52-2022-gje.jpg"
     },
     "rack": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/960px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
       "credit": "NERSC / Wikimedia Commons · Servertechnik, Archivbild",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "width": 1920
+      "width": 960,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
     },
     "exchange": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Frankfurt_Stock_Exchange.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Frankfurt_Stock_Exchange.jpg/1280px-Frankfurt_Stock_Exchange.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange.jpg",
       "credit": "Pythagomath · Frankfurter Börse 2014 · Archivfoto",
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Frankfurt_Stock_Exchange.jpg"
     },
     "ecb": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/European_Central_Bank_building%2C_Frankfurt.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/European_Central_Bank_building%2C_Frankfurt.jpg/1280px-European_Central_Bank_building%2C_Frankfurt.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_building%2C_Frankfurt.jpg",
       "credit": "acediscovery · EZB, Frankfurt · Ortsbild",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/European_Central_Bank_building%2C_Frankfurt.jpg"
     },
     "ha": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Home_Assistant_Dashboard.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Home_Assistant_Dashboard.png/1280px-Home_Assistant_Dashboard.png",
       "page": "https://commons.wikimedia.org/wiki/File:Home_Assistant_Dashboard.png",
       "credit": "Home Assistant · öffentlicher Demo-Dashboard-Screenshot, Januar 2026",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "width": 1596
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Home_Assistant_Dashboard.png"
     },
     "milky": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Roman_Galaxy_Center_Close_Up_on_Core.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Roman_Galaxy_Center_Close_Up_on_Core.png/960px-Roman_Galaxy_Center_Close_Up_on_Core.png",
       "page": "https://commons.wikimedia.org/wiki/File:Roman_Galaxy_Center_Close_Up_on_Core.png",
       "credit": "NASA, STScI, Caltech/IPAC; Bildbearbeitung: Pagan, DePasquale, Hurt, Fadda, Rizzo · Originalaufnahme Dezember 2026",
       "license": "NASA / public domain",
-      "width": 1280
+      "width": 960,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Roman_Galaxy_Center_Close_Up_on_Core.png"
     },
     "orion": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Roman_Orion_Star-Forming_Region.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Roman_Orion_Star-Forming_Region.jpg/960px-Roman_Orion_Star-Forming_Region.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Roman_Orion_Star-Forming_Region.jpg",
       "credit": "NASA, STScI, Caltech/IPAC; Bildbearbeitung: DePasquale, Hurt, Pagan, Fadda, Rizzo · Originalaufnahme Dezember 2026",
       "license": "NASA / public domain",
-      "width": 1280
+      "width": 960,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Roman_Orion_Star-Forming_Region.jpg"
     },
     "roman": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg/1280px-NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg",
       "page": "https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg",
       "credit": "NASA · Präsentation der Roman-Bilder, Dezember 2026",
       "license": "NASA / public domain",
-      "width": 1920
+      "width": 1280,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg",
+      "alternateUrl": "https://images-assets.nasa.gov/image/ACD26-0161-044/ACD26-0161-044~orig.jpg"
     },
     "imap": {
       "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005693/zirnstein_11-13-2026a_heliosphere.01500.jpg",
