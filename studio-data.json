@@ -1,0 +1,700 @@
+{
+  "date": "13.12.2026",
+  "media": {
+    "miami": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Miami%2C_Florida%2C_Skyline.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Miami%2C_Florida%2C_Skyline.jpg",
+      "credit": "Wilfredor · Miami, Archivfoto 2025",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 1920
+    },
+    "miami2": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Miami_Late_Afternoon_Skyline_2026.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Miami_Late_Afternoon_Skyline_2026.jpg",
+      "credit": "Euthman · Miami, März 2026 · Archivfoto",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1920
+    },
+    "trump": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
+      "credit": "White House · Treffen in Alaska, 15.08.2025 · Archivfoto",
+      "license": "US government / public domain",
+      "width": 1920
+    },
+    "eu": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Berlaymont_building_in_Brussels.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_in_Brussels.jpg",
+      "credit": "Stella Vogt / Pixabay · EU-Kommission, Ortsbild",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 1920
+    },
+    "train": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/ICE_4_Mannheim_Handelshafen_Jungbusch.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ICE_4_Mannheim_Handelshafen_Jungbusch.jpg",
+      "credit": "Hubert Berberich · ICE 4 in Mannheim, Juli 2025 · Archivfoto",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1920
+    },
+    "train2": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ICE_4_train_at_M%C3%BCnchen_Hauptbahnhof_May_2025.jpg",
+      "credit": "4300streetcar · München Hbf, Mai 2025 · Archivfoto",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1920
+    },
+    "berlin": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Berlin-Reichstag-52-2022-gje.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin-Reichstag-52-2022-gje.jpg",
+      "credit": "Wikimedia Commons / gje · Reichstag 2022 · Ortsbild",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1920
+    },
+    "rack": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+      "credit": "NERSC / Wikimedia Commons · Servertechnik, Archivbild",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 1920
+    },
+    "exchange": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Frankfurt_Stock_Exchange.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange.jpg",
+      "credit": "Pythagomath · Frankfurter Börse 2014 · Archivfoto",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 1920
+    },
+    "ecb": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/European_Central_Bank_building%2C_Frankfurt.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_building%2C_Frankfurt.jpg",
+      "credit": "acediscovery · EZB, Frankfurt · Ortsbild",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1920
+    },
+    "ha": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Home_Assistant_Dashboard.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Home_Assistant_Dashboard.png",
+      "credit": "Home Assistant · öffentlicher Demo-Dashboard-Screenshot, Januar 2026",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "width": 1596
+    },
+    "milky": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Roman_Galaxy_Center_Close_Up_on_Core.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_Galaxy_Center_Close_Up_on_Core.png",
+      "credit": "NASA, STScI, Caltech/IPAC; Bildbearbeitung: Pagan, DePasquale, Hurt, Fadda, Rizzo · Originalaufnahme Dezember 2026",
+      "license": "NASA / public domain",
+      "width": 1280
+    },
+    "orion": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Roman_Orion_Star-Forming_Region.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_Orion_Star-Forming_Region.jpg",
+      "credit": "NASA, STScI, Caltech/IPAC; Bildbearbeitung: DePasquale, Hurt, Pagan, Fadda, Rizzo · Originalaufnahme Dezember 2026",
+      "license": "NASA / public domain",
+      "width": 1280
+    },
+    "roman": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:NASA_Reveals_First_Roman_Space_Telescope_Images_at_AGU_2026_(ACD26-0161-044).jpg",
+      "credit": "NASA · Präsentation der Roman-Bilder, Dezember 2026",
+      "license": "NASA / public domain",
+      "width": 1920
+    },
+    "imap": {
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005693/zirnstein_11-13-2026a_heliosphere.01500.jpg",
+      "page": "https://svs.gsfc.nasa.gov/5693/",
+      "credit": "NASA Scientific Visualization Studio / AJ Christensen · Modellvisualisierung",
+      "license": "NASA / public domain",
+      "width": 1920
+    },
+    "imap2": {
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015125/15125_IMAP_Heliotail_Still.jpg",
+      "page": "https://svs.gsfc.nasa.gov/15125/",
+      "credit": "NASA Scientific Visualization Studio · Heliosphäre, Modellvisualisierung",
+      "license": "NASA / public domain",
+      "width": 1920
+    }
+  },
+  "scenes": [
+    {
+      "g": "Start",
+      "title": "Die Welt am Sonntag",
+      "tag": "13. DEZEMBER 2026",
+      "big": "morning.briefing",
+      "chips": [
+        "Welt",
+        "KI",
+        "Finanzen",
+        "Technik",
+        "Wissenschaft"
+      ],
+      "source": "https://www.tagesschau.de/archiv/allemeldungen?datum=2026-12-13",
+      "credit": "Redaktion · Nachrichtenüberblick",
+      "say": "Guten Morgen. Heute ist Sonntag, der dreizehnte Dezember. In der kommenden Woche stehen der Gipfel der zwanzig großen Wirtschaftsnationen und wichtige Notenbanktermine an. Neue Entwicklungen in der künstlichen Intelligenz sorgen erneut für Diskussionen. In Deutschland wechselt heute der Bahnfahrplan. Außerdem werfen wir einen Blick auf die neuesten Bilder des Roman Weltraumteleskops und ein wichtiges Sicherheitsupdate für Smart Home Systeme. Willkommen zum Morning Briefing.",
+      "d": 28,
+      "at": 0,
+      "cues": [
+        "Die Themen des Morgens",
+        "Weltgeschehen",
+        "KI und Technologie",
+        "Finanzmärkte"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "miami",
+        "train",
+        "milky"
+      ]
+    },
+    {
+      "g": "Welt",
+      "title": "Miami vor dem G20-Gipfel",
+      "tag": "WELTPOLITIK · 14.–15.12.",
+      "big": "G20",
+      "chips": [
+        "Handel",
+        "KI-Regeln",
+        "Diplomatie"
+      ],
+      "credit": "Foto: Euthman · CC BY 4.0 · März 2026 (Ortsbild, kein Gipfelfoto)",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "mediaSource": "https://commons.wikimedia.org/wiki/File:Miami_Late_Afternoon_Skyline_2026.jpg",
+      "source": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+      "say": "Morgen und am Dienstag treffen sich die Staats- und Regierungschefs der G zwanzig in Florida. Die Vereinigten Staaten sind Gastgeber. Auf der Agenda stehen unter anderem Fragen des internationalen Handels und der künstlichen Intelligenz. Besonders beobachtet wird das Verhältnis zwischen Washington und Peking. Ein Gipfel ist keine Garantie für verbindliche Vereinbarungen. Relevant ist deshalb nicht nur, was einzelne Regierungen ankündigen, sondern auch, welche gemeinsamen Beschlüsse tatsächlich veröffentlicht werden. Für Unternehmen können die Gespräche Hinweise auf den künftigen Kurs bei Zöllen, Lieferketten und Technologieexporten geben.",
+      "d": 37,
+      "at": 28,
+      "cues": [
+        "14.–15. Dezember",
+        "Miami · USA",
+        "Handel und Technologie",
+        "Gemeinsame Beschlüsse abwarten"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "miami",
+        "miami2"
+      ]
+    },
+    {
+      "g": "Welt",
+      "title": "Wer nimmt teil?",
+      "tag": "MELDUNG · HEUTE 09:28",
+      "big": "Virtuelle Teilnahme?",
+      "chips": [
+        "Trump: Putin soll zugeschaltet werden",
+        "Bestätigung abwarten"
+      ],
+      "source": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
+      "credit": "Tagesschau · 13.12.",
+      "say": "Am Sonntagmorgen meldet die Tagesschau unter Berufung auf Donald Trump, dass der russische Präsident Wladimir Putin virtuell am Gipfel teilnehmen soll. Das ist zunächst eine Aussage des amerikanischen Präsidenten und keine unabhängig bestätigte Teilnahme. Im Mittelpunkt der Aufmerksamkeit dürfte auch stehen, ob sich die Gesprächsformate auf den Krieg in der Ukraine auswirken. Eine Ankündigung von Gesprächen ist dabei noch kein Ergebnis. Für die Einordnung ist es wichtig, zwischen der Teilnahme an einem Gipfel, möglichen Verhandlungen und verbindlichen Zusagen zu unterscheiden.",
+      "d": 35,
+      "at": 65,
+      "cues": [
+        "Angekündigte Zuschaltung",
+        "Teilnahme noch zu bestätigen",
+        "Diplomatie",
+        "Ankündigung ≠ Ergebnis"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "trump",
+        "miami"
+      ]
+    },
+    {
+      "g": "Welt",
+      "title": "Europa und die Ukraine",
+      "tag": "EU · FINANZIERUNG",
+      "big": "Hilfen und Haushaltsrahmen",
+      "video": "https://upload.wikimedia.org/wikipedia/commons/b/bd/European_Commission_President_Ursula_von_der_Leyen_receives_the_Prime_Minister_of_Hungary_P%C3%A9ter_Magyar_%28I-290282%29.webm",
+      "videoMax": 28,
+      "credit": "© Europäische Union 2026 / EC · CC BY 4.0 · Archiv 29.05.2026 · stummer Ausschnitt",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "mediaSource": "https://commons.wikimedia.org/wiki/File:European_Commission_President_Ursula_von_der_Leyen_receives_the_Prime_Minister_of_Hungary_P%C3%A9ter_Magyar_(I-290282).webm",
+      "source": "https://audiovisual.ec.europa.eu/de/media/video/I-299436",
+      "say": "Auch die Europäische Kommission beschäftigt sich mit der weiteren Finanzierung der Ukraine. Bei der Presseunterrichtung am Freitag ging es um den Zusammenhang zwischen europäischen Hilfen, dem Programm des Internationalen Währungsfonds und dem mehrjährigen EU Haushalt. Die Kommission erklärte, weitere Gespräche mit den Mitgliedstaaten führen zu wollen. Hier sehen wir ausdrücklich Archivaufnahmen aus Brüssel, nicht den Auftritt vom Freitag. Das aktuelle Originalbriefing ist bei den Quellen verlinkt.",
+      "d": 29,
+      "at": 100,
+      "cues": [
+        "EU-Hilfen",
+        "Internationaler Währungsfonds",
+        "Haushaltsrahmen",
+        "Archivmaterial"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "eu"
+      ],
+      "videoCredit": "© Europäische Union 2026 / EC · CC BY 4.0 · Archiv 29.05.2026 · stummer Ausschnitt"
+    },
+    {
+      "g": "Deutschland",
+      "title": "Neuer Bahnfahrplan",
+      "tag": "DEUTSCHLAND · AB HEUTE",
+      "big": "13. Dezember",
+      "chips": [
+        "Fahrplanwechsel",
+        "Baustellen",
+        "Verbindungen prüfen"
+      ],
+      "source": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
+      "credit": "Tagesschau · Verbraucher-FAQ",
+      "say": "In Deutschland gilt ab heute der neue Fahrplan der Bahn. Wer regelmäßig mit dem Zug unterwegs ist, sollte die gewohnten Verbindungen neu prüfen. Fahrplanänderungen können neue Reisemöglichkeiten bringen, zugleich aber auch Umleitungen, geänderte Abfahrtszeiten oder Ersatzverkehr. Die Tagesschau weist darauf hin, dass neben dem neuen Angebot zahlreiche Bauarbeiten anstehen. Gerade bei Umstiegen lohnt es sich daher, nicht nur den ersten Zug, sondern die gesamte Reisekette zu kontrollieren. Auch bereits geplante Fahrten können von Baustellen betroffen sein. Die genauen Auswirkungen sind streckenabhängig.",
+      "d": 35,
+      "at": 129,
+      "cues": [
+        "Fahrplanwechsel",
+        "Neue Verbindungen prüfen",
+        "Baustellen beachten",
+        "Umstiege kontrollieren"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "train",
+        "train2"
+      ]
+    },
+    {
+      "g": "Deutschland",
+      "title": "Weitere Meldungen im Überblick",
+      "tag": "INLAND & AUSLAND · HEUTE",
+      "big": "Kurzmeldungen",
+      "chips": [
+        "Die Linke: neuer Umgang mit AfD",
+        "Israel: Proteste nach Machtwechsel",
+        "Serbien: Staatstrauer"
+      ],
+      "source": "https://www.tagesschau.de/archiv/allemeldungen?datum=2026-12-13",
+      "credit": "Tagesschau · Nachrichtenarchiv vom Sonntag",
+      "say": "Weitere Meldungen aus dem Sonntagsarchiv: In Deutschland hat die Linke nach der Wahl des Ministerpräsidenten in Sachsen-Anhalt einen Plan zum Umgang mit der AfD beschlossen. In Israel berichtet die Tagesschau über Proteste nach dem Amtsantritt des neuen Ministerpräsidenten Eisenkot. In Serbien wird nach Explosionen in einer Sprengstofffabrik die Ursache untersucht; das Land trauert um die Betroffenen. In allen drei Fällen dürfte sich die Nachrichtenlage weiterentwickeln. Einzelheiten und neue Meldungen lassen sich über die verlinkte Tagesübersicht nachlesen.",
+      "d": 33,
+      "at": 164,
+      "cues": [
+        "Deutschland",
+        "Israel",
+        "Serbien",
+        "Weitere Entwicklungen beobachten"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "berlin"
+      ]
+    },
+    {
+      "g": "KI",
+      "title": "OpenAI stellt GPT-6.3 Astra vor",
+      "tag": "KI · 11. DEZEMBER",
+      "big": "GPT-6.3 Astra",
+      "chips": [
+        "Softwareentwicklung",
+        "Visuelle Gestaltung",
+        "Recherche"
+      ],
+      "source": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2",
+      "credit": "OpenAI · API-Änderungsprotokoll · Herstellerangaben",
+      "say": "OpenAI hat am Freitag GPT sechs Punkt drei Astra veröffentlicht. Im Änderungsprotokoll der Programmierschnittstelle nennt der Anbieter komplexe Softwareentwicklung, visuelle Gestaltung und Recherche als Anwendungsbereiche. Das Modell ist für anspruchsvollere Aufgaben gedacht, nicht unbedingt für jede einfache Alltagsfrage. Die entscheidende Frage für Anwender ist, ob der zusätzliche Aufwand tatsächlich zu besseren Ergebnissen führt. Bei umfangreichen Projekten zählen dabei nicht nur die Antworten, sondern auch Fehlerquoten, die Zahl der nötigen Korrekturen und der gesamte Ressourcenverbrauch. Die Herstellerankündigung allein beantwortet diese Fragen noch nicht.",
+      "d": 36,
+      "at": 197,
+      "cues": [
+        "Herstellerankündigung",
+        "Softwareentwicklung",
+        "Visuelle Gestaltung",
+        "Unabhängige Tests abwarten"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "rack"
+      ]
+    },
+    {
+      "g": "KI",
+      "title": "KI-Qualität und Sicherheit",
+      "tag": "KI · EINORDNUNG",
+      "big": "Leistung ≠ Verlässlichkeit",
+      "chips": [
+        "Quellenprüfung",
+        "Sicherheitsbewertung",
+        "Kosten je Ergebnis"
+      ],
+      "source": "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview",
+      "credit": "OpenAI · System Card vom 11.12. · redaktionelle Einordnung",
+      "say": "Zu einem neuen KI Modell gehören auch Untersuchungen seiner Grenzen und Risiken. OpenAI hat dazu eine eigene Sicherheitsdokumentation veröffentlicht. Für die Praxis bedeutet das: Eine bessere Modellleistung ersetzt weder die Überprüfung von Fakten noch eine sorgfältige Kontrolle von Aktionen. Wer einen Agenten mit Dateien, E-Mails oder einem Softwareprojekt verbindet, sollte Schreibrechte bewusst vergeben und wichtige Änderungen nachvollziehbar protokollieren. Für automatisierte Nachrichtenproduktionen ist das besonders relevant, weil das Modell selbständig Quellen auswählt. Der Qualitätsmaßstab ist dann nicht die Menge gefundener Artikel, sondern die Relevanz, Aktualität und Verlässlichkeit der finalen Ausgabe.",
+      "d": 39,
+      "at": 233,
+      "cues": [
+        "Sicherheitsbewertung",
+        "Fakten prüfen",
+        "Schreibrechte begrenzen",
+        "Kosten je Ergebnis"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "rack"
+      ]
+    },
+    {
+      "g": "Finanzen",
+      "title": "DAX schließt im Minus",
+      "tag": "BÖRSE · FREITAGSSCHLUSS 11.12.",
+      "big": "25.315,60",
+      "metric": "−1,13 %",
+      "chips": [
+        "−289,45 Punkte",
+        "Xetra · 17:50 Uhr",
+        "Sonntag: kein neuer Schlusskurs"
+      ],
+      "chart": [
+        [
+          "10.12.",
+          25605.05
+        ],
+        [
+          "11.12.",
+          25315.6
+        ]
+      ],
+      "source": "https://ard-customer.vwd.com/tagesschau/dax-index-846900/",
+      "credit": "Tagesschau · Xetra, 11.12.2026",
+      "say": "An den Finanzmärkten betrachten wir am Sonntag die zuletzt abgeschlossene Handelswoche. Der DAX steht laut der Börsenübersicht der Tagesschau bei fünfundzwanzigtausenddreihundertfünfzehn Komma sechs Punkten. Das entspricht einem Tagesverlust von eins Komma dreizehn Prozent am Freitag. Es ist kein aktueller Sonntagskurs. Einzelne Kursschwankungen erklären noch keinen langfristigen Trend. Deshalb ist für den Wochenstart wichtig, welche Nachrichten bereits in den Kursen enthalten sind und welche neuen Daten in den kommenden Tagen hinzukommen.",
+      "d": 31,
+      "at": 272,
+      "cues": [
+        "Freitagsschluss",
+        "25.315,60 Punkte",
+        "−289,45 Punkte",
+        "−1,13 %"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "exchange"
+      ],
+      "chartTitle": "DAX · Schlusskurse",
+      "chartUnit": "Punkte"
+    },
+    {
+      "g": "Finanzen",
+      "title": "Wall Street: Freitag im Vergleich",
+      "tag": "FINANZMÄRKTE · 11.12.2026",
+      "big": "Nasdaq +1,09 %",
+      "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "credit": "Reuters · 11.12.2026",
+      "say": "In den Vereinigten Staaten erholten sich die Technologieaktien am Freitag. Der Nasdaq gewann eins Komma null neun Prozent, der S und P fünfhundert null Komma achtundzwanzig Prozent. Der Dow Jones sank um rund null Komma einunddreißig Prozent. Auf Wochensicht lagen alle drei Indizes im Minus. Die Grafik zeigt die tatsächlichen Tagesveränderungen und keine Prognose.",
+      "chartTitle": "US-Indizes · Tagesveränderung",
+      "chartUnit": "%",
+      "chart": [
+        [
+          "Nasdaq",
+          1.09
+        ],
+        [
+          "S&P 500",
+          0.28
+        ],
+        [
+          "Dow Jones",
+          -0.31
+        ]
+      ],
+      "photos": [
+        "exchange",
+        "ecb"
+      ],
+      "cues": [
+        "Freitagsschluss",
+        "Tagesveränderungen",
+        "Wochenbilanz negativ"
+      ],
+      "d": 24
+    },
+    {
+      "g": "Finanzen",
+      "title": "Kapital sucht Sicherheit",
+      "tag": "FONDSFLÜSSE · WOCHE BIS 09.12.",
+      "big": "33,56 Mrd. $",
+      "metric": "Geldmarktfonds: Nettozufluss",
+      "chart": [
+        [
+          "Geldmarkt",
+          33.56
+        ],
+        [
+          "Anleihen",
+          -2.04
+        ],
+        [
+          "EM-Aktien",
+          -1.26
+        ]
+      ],
+      "chips": [
+        "Weltweite Fondsströme",
+        "Angaben in Mrd. US-Dollar"
+      ],
+      "source": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
+      "credit": "Reuters · 11.12.2026",
+      "say": "Reuters meldet für die Woche bis zum neunten Dezember einen erheblichen Zufluss in Geldmarktfonds von rund dreiunddreißig Komma sechs Milliarden US Dollar. Bei globalen Anleihefonds verzeichnet der Bericht dagegen einen Abfluss von rund zwei Milliarden. Auch Schwellenländer Aktienfonds gaben Kapital ab. Als Hintergrund nennt Reuters die Unsicherheit über KI Investitionen und den weiteren Zinskurs in den Vereinigten Staaten. Solche Kapitalflüsse helfen, die Stimmung an den Märkten einzuordnen. Sie sind jedoch weder eine Garantie für fallende Aktienkurse noch eine Prognose für die nächsten Handelstage.",
+      "d": 36,
+      "at": 303,
+      "cues": [
+        "Geldmarkt +33,56 Mrd. $",
+        "Anleihen −2,04 Mrd. $",
+        "EM-Aktien −1,26 Mrd. $",
+        "Woche bis 09.12."
+      ],
+      "originalTitle": null,
+      "photos": [
+        "exchange",
+        "ecb"
+      ],
+      "chartTitle": "Weltweite Fondsströme",
+      "chartUnit": "Mrd. US-Dollar"
+    },
+    {
+      "g": "Finanzen",
+      "title": "Die Börsenwoche voraus",
+      "tag": "KALENDER · 14.–18.12.",
+      "big": "Zinsen & KI-Zahlen",
+      "chips": [
+        "EZB und weitere Notenbanken",
+        "Oracle",
+        "Micron"
+      ],
+      "source": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
+      "extra": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+      "credit": "Reuters · Wochenvorschau vom 11.12.",
+      "say": "Die kommende Woche ist für Anleger besonders interessant. Reuters verweist auf anstehende Ergebnisse von Micron und Oracle. Beide Unternehmen stehen in unterschiedlichen Teilen des KI Infrastrukturgeschäfts. Bei den Berichten wird es nicht nur um Umsatzwachstum gehen, sondern auch um Investitionen, Finanzierung und Erwartungen für die kommenden Quartale. Gleichzeitig stehen Sitzungen mehrerer Notenbanken an, darunter die Europäische Zentralbank. Zinsentscheidungen können die Bewertung von Unternehmen beeinflussen, insbesondere wenn sie stark von zukünftigen Gewinnen abhängen. Die Ergebnisse dieser Termine liegen zum jetzigen Zeitpunkt noch nicht vor.",
+      "d": 36,
+      "at": 339,
+      "cues": [
+        "Notenbanktermine",
+        "Oracle",
+        "Micron",
+        "Erwartungen und Investitionen"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "ecb",
+        "exchange"
+      ]
+    },
+    {
+      "g": "Technik",
+      "title": "Home Assistant: Sicherheitsupdate",
+      "tag": "SMART HOME · 11. DEZEMBER",
+      "big": "2026.12.2",
+      "metric": "Kritisches Update",
+      "credit": "Originalgrafik: Home Assistant · Sicherheitshinweis",
+      "source": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "say": "Home Assistant hat auf eine kritische Sicherheitslücke in der Python Bibliothek orjson reagiert. Das Projekt empfiehlt, mindestens auf Version zweitausendsechsundzwanzig Punkt zwölf Punkt zwei zu aktualisieren. Nach Angaben des Teams gibt es bislang keine Hinweise darauf, dass die Schwachstellen in einer Home Assistant Installation ausgenutzt wurden. Als Vorsichtsmaßnahme hat der Cloud Anbieter den Fernzugriff älterer betroffener Versionen eingeschränkt. Wer eine eigene Installation betreibt, sollte deshalb die installierte Version prüfen und die offiziellen Updatehinweise beachten. Die Meldung betrifft das zugrunde liegende Softwarepaket und nicht nur einzelne Smart Home Geräte.",
+      "d": 39,
+      "at": 375,
+      "cues": [
+        "Sicherheitsupdate",
+        "Version 2026.12.2",
+        "orjson",
+        "Offizielle Updatehinweise"
+      ],
+      "originalTitle": "Critical security update in Home Assistant 2026.12.2",
+      "photos": [
+        "ha"
+      ]
+    },
+    {
+      "g": "Technik",
+      "title": "Was sich im Smart Home ändert",
+      "tag": "DEZEMBER-RELEASE",
+      "big": "Mehr lokale Kontrolle",
+      "chips": [
+        "Kameraansicht",
+        "Sprachassistenz",
+        "Energie-Dashboard"
+      ],
+      "source": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+      "credit": "Home Assistant · Monatsversion 02.12.2026",
+      "say": "Neben der Sicherheitskorrektur enthält die Dezember Version zahlreiche funktionale Neuerungen. Dazu gehören Verbesserungen der Kameraansicht, der Sprachassistenz und des Energie Dashboards. Interessant ist die Entwicklung hin zu einer einheitlicheren Bedienung sehr unterschiedlicher Geräte. Eine neue Oberfläche ist allerdings nicht automatisch ein Grund, eine stabile Installation umzustellen. Es lohnt sich, Funktionsupdates von dringenden Sicherheitsupdates zu unterscheiden. Neue experimentelle Funktionen können zunächst separat getestet werden. Sicherheitskorrekturen sollte man dagegen nach den Empfehlungen des Herstellers zeitnah einspielen.",
+      "d": 32,
+      "at": 414,
+      "cues": [
+        "Kameraansicht",
+        "Sprachassistenz",
+        "Energie-Dashboard",
+        "Funktions- und Sicherheitsupdates trennen"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "ha"
+      ]
+    },
+    {
+      "g": "Wissenschaft",
+      "title": "IMAP: Neue Strukturen am Rand des Sonnensystems",
+      "tag": "NASA · 08. DEZEMBER",
+      "big": "Die Heliosphäre",
+      "video": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005693/zirnsteinConstant_11-18-2026b_heliosphere_1920x1080.mp4",
+      "videoMax": 30,
+      "credit": "NASA Scientific Visualization Studio · AJ Christensen · Modellvisualisierung · Full HD Quelle",
+      "mediaSource": "https://svs.gsfc.nasa.gov/5693/",
+      "source": "https://svs.gsfc.nasa.gov/5693/",
+      "say": "Die NASA hat diese Woche erste Ergebnisse der Mission IMAP vorgestellt. Sie untersucht den Übergang zwischen dem Einflussbereich der Sonne und dem interstellaren Raum. Die Daten deuten auf eine bisher nicht ausreichend verstandene Struktur an der äußeren Grenze dieses Bereichs hin. Diese Originalvisualisierung zeigt eine wissenschaftliche Modellrechnung, keine Kameraaufnahme. Die dargestellten Farben machen Eigenschaften des Plasmas und der Sonnenwindströmungen sichtbar.",
+      "d": 26,
+      "at": 446,
+      "cues": [
+        "IMAP",
+        "Heliosphäre",
+        "Sonnenwind",
+        "Modellvisualisierung"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "imap",
+        "imap2"
+      ],
+      "videoCredit": "NASA Scientific Visualization Studio · AJ Christensen · Modellvisualisierung · Full HD Quelle"
+    },
+    {
+      "g": "Wissenschaft",
+      "title": "Sonnenwind und Grenzschichten",
+      "tag": "NASA · ORIGINALVISUALISIERUNG",
+      "big": "Strukturen in Bewegung",
+      "video": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005693/zirnstein_11-13-2026a_heliosphere_1920x1080.mp4",
+      "videoMax": 42,
+      "credit": "NASA Scientific Visualization Studio · AJ Christensen · Modellvisualisierung",
+      "source": "https://svs.gsfc.nasa.gov/5693/",
+      "say": "In einer weiteren NASA Visualisierung wird die räumliche Entwicklung dieser Strukturen deutlich. Der schnelle und der langsamere Sonnenwind können miteinander wechselwirken. Die Wissenschaftler vermuten, dass sich dabei Wirbel bilden, die sich bis an den Rand der Heliosphäre auswirken. Ob diese Erklärung sämtliche beobachteten Details trifft, müssen weitere Messungen zeigen. Das Interessante an IMAP ist deshalb nicht nur die einzelne Entdeckung. Die Mission ermöglicht es auch, Veränderungen über längere Zeiträume zu verfolgen und damit theoretische Modelle der Umgebung unseres Sonnensystems besser zu prüfen.",
+      "d": 36,
+      "at": 472,
+      "cues": [
+        "Schneller Sonnenwind",
+        "Langsamer Sonnenwind",
+        "Wechselwirkungen",
+        "Weitere Messungen"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "imap2",
+        "imap"
+      ],
+      "videoCredit": "NASA Scientific Visualization Studio · AJ Christensen · Modellvisualisierung"
+    },
+    {
+      "g": "Wissenschaft",
+      "title": "Roman: Sieben erste Bilder",
+      "tag": "NASA · 07. DEZEMBER",
+      "big": "Ein neuer Blick ins All",
+      "video": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020416/RST_Space_2_Beauty_4k_30fps_h264.mp4",
+      "videoMax": 45,
+      "credit": "NASA Goddard Conceptual Image Lab · ältere Teleskopanimation, keine aktuelle Aufnahme",
+      "mediaSource": "https://svs.gsfc.nasa.gov/20416/",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "say": "Einen weiteren wissenschaftlichen Meilenstein meldet die NASA beim Nancy Grace Roman Weltraumteleskop. Am siebten Dezember wurden sieben erste wissenschaftliche Ansichten veröffentlicht. Die hier gezeigte Animation illustriert das Teleskop selbst. Die anschließend gezeigten Bilder sind dagegen tatsächlich neue Beobachtungen. Roman kombiniert einen großen Himmelsausschnitt mit hoher Auflösung. Damit können großflächige Beobachtungen deutlich schneller durchgeführt werden. Das eröffnet neue Möglichkeiten, Veränderungen im Universum systematisch zu erfassen.",
+      "d": 28,
+      "at": 508,
+      "cues": [
+        "Roman",
+        "Sieben erste Bilder",
+        "Großes Sichtfeld",
+        "Teleskopanimation"
+      ],
+      "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "photos": [
+        "roman",
+        "milky"
+      ],
+      "videoCredit": "NASA Goddard Conceptual Image Lab · ältere Teleskopanimation, keine aktuelle Aufnahme"
+    },
+    {
+      "g": "Wissenschaft",
+      "title": "Das Zentrum der Milchstraße",
+      "tag": "ROMAN · ORIGINALAUFNAHME",
+      "big": "300 Millionen Sterne",
+      "credit": "NASA, STScI, Caltech/IPAC · Bildbearbeitung: DePasquale, Pagan, Hurt, Fadda, Rizzo",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "say": "Das Bild des Zentrums unserer Milchstraße ist ein besonders anschauliches Beispiel. Laut NASA enthält das aus achtundzwanzig Bildfeldern zusammengesetzte Mosaik etwa dreihundert Millionen Sterne. In diesem Gebiet soll Roman künftig nach zeitlichen Helligkeitsveränderungen suchen. Solche Beobachtungen können unter anderem Hinweise auf Planeten und andere Objekte liefern, die sich nicht einfach direkt fotografieren lassen. Hier sehen wir einen Ausschnitt aus dem veröffentlichten Originalbild. Die sichtbaren Strukturen sind also nicht von einer generativen KI erfunden worden.",
+      "d": 32,
+      "at": 536,
+      "cues": [
+        "Milchstraße",
+        "28 Bildfelder",
+        "300 Millionen Sterne",
+        "Originalbild"
+      ],
+      "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "photos": [
+        "milky",
+        "roman"
+      ]
+    },
+    {
+      "g": "Wissenschaft",
+      "title": "Orionnebel in neuer Detailtiefe",
+      "tag": "ROMAN · ORIGINALAUFNAHME",
+      "big": "Sternentstehung",
+      "credit": "NASA, STScI, Caltech/IPAC · Bildbearbeitung: DePasquale, Pagan, Hurt, Fadda, Rizzo",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "say": "Auch im Orionnebel zeigt Roman eine große Region, in der Sterne und möglicherweise Planetensysteme entstehen. Das veröffentlichte Bild wurde aus acht Bildfeldern zusammengesetzt. Die NASA berichtet, dass die Aufnahmen innerhalb von zehn Stunden entstanden sind. Wichtig ist dabei die Verbindung aus großem Sichtfeld und hoher Detailtiefe: Forschende erhalten nicht nur Einzelansichten, sondern auch Informationen über den räumlichen Zusammenhang verschiedener Entwicklungsstadien. Solche Beobachtungen sind eine Grundlage für weitere wissenschaftliche Auswertungen.",
+      "d": 30,
+      "at": 568,
+      "cues": [
+        "Orionnebel",
+        "8 Bildfelder",
+        "10 Stunden",
+        "Originalbild"
+      ],
+      "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "photos": [
+        "orion"
+      ]
+    },
+    {
+      "g": "Ausblick",
+      "title": "Was in der kommenden Woche zählt",
+      "tag": "AUSBLICK · AB MONTAG",
+      "big": "Gipfel · Zinsen · KI",
+      "chips": [
+        "G20 am 14./15.12.",
+        "Notenbanktermine",
+        "Unternehmenszahlen"
+      ],
+      "source": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+      "credit": "Reuters · Wochenvorschau · redaktionelle Zusammenfassung",
+      "say": "Zum Abschluss der Blick nach vorn. Die politischen Gespräche in Miami, die kommenden Notenbanktermine und die Geschäftszahlen wichtiger Technologieunternehmen dürften die Nachrichtenlage der Woche prägen. In Deutschland beginnt der neue Bahnfahrplan, und beim Smart Home ist ein aktuelles Sicherheitsupdate zu beachten. Damit endet diese Ausgabe von Morning Briefing. Alle verwendeten Quellen und die Herkunft der Originalbilder und Videos findest du direkt unter dem Player. Einen guten Start in die neue Woche.",
+      "d": 31,
+      "at": 598,
+      "cues": [
+        "G20",
+        "Notenbanken",
+        "Unternehmenszahlen",
+        "Bahnfahrplan"
+      ],
+      "originalTitle": null,
+      "photos": [
+        "ecb",
+        "miami"
+      ]
+    }
+  ],
+  "voice": "de_DE-kerstin-low",
+  "screenshotSources": [
+    {
+      "key": "ha-news",
+      "source": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "selector": "h1",
+      "credit": "Home Assistant · Original-Website, Überschriftenausschnitt · CC BY-NC-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "scenes": [
+        "Home Assistant: Sicherheitsupdate"
+      ]
+    },
+    {
+      "key": "nasa-news",
+      "source": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "selector": "h1",
+      "credit": "NASA · Original-Pressemitteilung, Überschriftenausschnitt",
+      "license": "NASA / public domain",
+      "scenes": [
+        "Roman: Sieben erste Bilder",
+        "Das Zentrum der Milchstraße",
+        "Orionnebel in neuer Detailtiefe"
+      ]
+    }
+  ]
+}
