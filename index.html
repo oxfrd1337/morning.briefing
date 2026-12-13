@@ -1,226 +1,50 @@
 <!doctype html>
-<html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>morning.briefing · 30-Sekunden-Test</title>
-  <style>
-    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #111827; color: #f8fafc; }
-    body { margin: 0; }
-    main { max-width: 860px; padding: 36px 20px; margin: auto; }
-    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.75rem); letter-spacing: -.05em; }
-    p { margin: .5rem 0 1rem; color: #cbd5e1; }
-    .player { display: grid; place-items: center; aspect-ratio: 16/9; min-height: 200px; background: #030712; }
-    .player iframe { width: 100%; height: 100%; border: 0; }
-    .controls, nav { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: 1rem; align-items: center; }
-    button, select { font: inherit; color: inherit; background: #233149; border: 1px solid #536986; border-radius: .4rem; padding: .5rem .75rem; }
-    button:not(:disabled), select:not(:disabled) { cursor: pointer; }
-    button[aria-current="true"], #play { background: #a5f3fc; color: #10233a; }
-    button:disabled, select:disabled { opacity: .55; }
-    button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #67e8f9; outline-offset: 3px; }
-    progress { width: 100%; accent-color: #67e8f9; display: block; }
-    a { color: #a5f3fc; }
-    h2 { font-size: 1rem; margin-bottom: .25rem; }
-    #position { display: block; text-align: right; font-variant-numeric: tabular-nums; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>morning.briefing</h1>
-    <p>30-Sekunden-Test mit zwei tagesschau-Ausgaben</p>
-    <div class="player">
-      <span id="load" role="status">YouTube-Player wird automatisch vorbereitet …</span>
-    </div>
-    <p id="status" role="status">YouTube-Player wird automatisch vorbereitet.</p>
-    <progress id="progress" max="30" value="0" aria-label="Fortschritt der Sendung"></progress>
-    <output id="position">00:00 / 00:30</output>
-    <div class="controls">
-      <button id="play" disabled>Play · Sendung starten</button>
-      <label for="speed">Tempo</label>
-      <select id="speed" disabled><option value="1">1×</option></select>
-    </div>
-    <h2>Kapitel</h2>
-    <nav id="chapters" aria-label="Kapitel der Testsendung"></nav>
-    <p>Originale auf YouTube <a href="https://www.youtube.com/watch?v=n_Y8ly4MMJ0">tagesschau vom 01.09.2026</a> ·
-      <a href="https://www.youtube.com/watch?v=3KlEfwc3aHI">tagesschau vom 23.06.2026</a></p>
-  </main>
-  <script>
-    "use strict";
-    const scenes = [
-      { videoId: "n_Y8ly4MMJ0", start: 22, title: "01.09. · Flughafen Leipzig/Halle" },
-      { videoId: "3KlEfwc3aHI", start: 15, title: "23.06. · Renten-Vorschläge" }
-    ];
-    const duration = 15;
-    const load = document.querySelector("#load");
-    const play = document.querySelector("#play");
-    const speed = document.querySelector("#speed");
-    const status = document.querySelector("#status");
-    const progress = document.querySelector("#progress");
-    const position = document.querySelector("#position");
-    let player;
-    let chapter = 0;
-    let ready = false;
-    let started = false;
-    let finished = false;
-    let failed = false;
-    let waitingForPlayback = false;
-    let preferredRate = 1;
-    let finishing = false;
-
-    const chapterButtons = scenes.map((scene, index) => {
-      const button = document.createElement("button");
-      button.textContent = "00:" + String(index * duration).padStart(2, "0") + " · " + scene.title;
-      button.disabled = true;
-      button.addEventListener("click", () => openChapter(index));
-      document.querySelector("#chapters").append(button);
-      return button;
-    });
-
-    function renderPosition(elapsed) {
-      progress.value = elapsed;
-      position.value = "00:" + String(Math.floor(elapsed)).padStart(2, "0") + " / 00:30";
-    }
-
-    function openChapter(index) {
-      finishing = false;
-      chapter = index;
-      started = true;
-      finished = false;
-      failed = false;
-      waitingForPlayback = true;
-      chapterButtons.forEach((button, item) => button.setAttribute("aria-current", String(item === chapter)));
-      renderPosition(chapter * duration);
-      play.textContent = "Lädt …";
-      status.textContent = "Lädt automatisch · " + scenes[index].title;
-      const scene = scenes[index];
-      player.loadVideoById({ videoId: scene.videoId, startSeconds: scene.start, endSeconds: scene.start + duration });
-    }
-
-    function finishChapter() {
-      if (finishing || finished || waitingForPlayback) return;
-      finishing = true;
-      if (chapter + 1 < scenes.length) {
-        openChapter(chapter + 1);
-        return;
-      }
-      finished = true;
-      renderPosition(scenes.length * duration);
-      player.pauseVideo();
-      play.textContent = "Erneut abspielen";
-      status.textContent = "Test beendet";
-    }
-
-    function renderRates() {
-      const rates = player.getAvailablePlaybackRates() || [];
-      speed.replaceChildren(...rates.map(rate => new Option(String(rate).replace(".", ",") + "×", rate)));
-      speed.value = String(player.getPlaybackRate());
-      speed.disabled = rates.length < 2;
-    }
-
-    function onStateChange({ data }) {
-      if (finished || failed) return;
-      if (data === YT.PlayerState.PLAYING && !started) {
-        started = true;
-        waitingForPlayback = true;
-        chapterButtons[0].setAttribute("aria-current", "true");
-      }
-      if (data === YT.PlayerState.PLAYING && started) {
-        if (waitingForPlayback) {
-          const actualId = player.getVideoData()?.video_id;
-          if (actualId && actualId !== scenes[chapter].videoId) return;
-          waitingForPlayback = false;
-          renderRates();
-          if (player.getAvailablePlaybackRates().includes(preferredRate)) player.setPlaybackRate(preferredRate);
-        }
-        play.textContent = "Pausieren";
-        status.textContent = "Läuft · " + scenes[chapter].title;
-      } else if (data === YT.PlayerState.PAUSED && started && !waitingForPlayback) {
-        if (player.getCurrentTime() >= scenes[chapter].start + duration - 0.15) { finishChapter(); return; }
-        play.textContent = "Fortsetzen";
-        status.textContent = "Pausiert · " + scenes[chapter].title;
-      } else if (data === YT.PlayerState.ENDED && started && !waitingForPlayback) {
-        finishChapter();
-      }
-    }
-
-    play.addEventListener("click", () => {
-      if (!ready) return;
-      if (!started) {
-        started = true;
-        waitingForPlayback = true;
-        chapterButtons[0].setAttribute("aria-current", "true");
-        play.textContent = "Lädt …";
-        status.textContent = "Sendung startet …";
-        player.playVideo();
-      } else if (finished || failed) openChapter(failed ? chapter : 0);
-      else if (player.getPlayerState() === YT.PlayerState.PLAYING) player.pauseVideo();
-      else player.playVideo();
-    });
-
-    speed.addEventListener("change", () => {
-      preferredRate = Number(speed.value);
-      player.setPlaybackRate(preferredRate);
-      speed.value = String(player.getPlaybackRate());
-    });
-
-    window.setInterval(() => {
-      if (!ready || !started || finished || failed || waitingForPlayback ||
-          player.getPlayerState() !== YT.PlayerState.PLAYING) return;
-      const elapsed = player.getCurrentTime() - scenes[chapter].start;
-      if (elapsed >= duration) finishChapter();
-      else renderPosition(chapter * duration + Math.max(0, elapsed));
-    }, 100);
-
-    function initializePlayer() {
-      status.textContent = "YouTube-Player wird geladen …";
-      const script = document.createElement("script");
-      let timeout;
-      function loadingFailed() {
-        if (ready) return;
-        status.textContent = "YouTube konnte nicht geladen werden. Lade die Seite erneut oder nutze die Links zu den Originalen.";
-      }
-      window.onYouTubeIframeAPIReady = () => {
-        const iframe = document.createElement("iframe");
-        iframe.id = "youtube";
-        iframe.title = "YouTube-Player für morning.briefing";
-        iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        iframe.allowFullscreen = true;
-        iframe.referrerPolicy = "strict-origin-when-cross-origin";
-        iframe.src = "https://www.youtube-nocookie.com/embed/" + scenes[0].videoId +
-          "?enablejsapi=1&playsinline=1&rel=0&start=" + scenes[0].start + "&end=" + (scenes[0].start + duration) + "&origin=" + encodeURIComponent(location.origin);
-        load.replaceWith(iframe);
-        player = new YT.Player(iframe.id, {
-          events: {
-            onReady() {
-              window.clearTimeout(timeout);
-              ready = true;
-              const { videoId, start } = scenes[0];
-              player.cueVideoById({ videoId, startSeconds: start, endSeconds: start + duration });
-              play.disabled = false;
-              chapterButtons.forEach(button => { button.disabled = false; });
-              status.textContent = "Bereit · Einmal Play drücken. Beide Beiträge folgen automatisch.";
-            },
-            onStateChange,
-            onPlaybackRateChange() { renderRates(); },
-            onAutoplayBlocked() {
-              play.textContent = "Fortsetzen";
-              status.textContent = "Der Browser blockiert die automatische Wiedergabe. Erlaube automatische Wiedergabe mit Ton für diese Website oder drücke Fortsetzen.";
-            },
-            onError({ data }) {
-              failed = true;
-              play.textContent = "Erneut versuchen";
-              status.textContent = "YouTube-Wiedergabe fehlgeschlagen (Code " + data + "). Wähle ein Kapitel oder öffne das Original auf YouTube.";
-            }
-          }
-        });
-      };
-      script.src = "https://www.youtube.com/iframe_api";
-      script.addEventListener("error", loadingFailed);
-      timeout = window.setTimeout(loadingFailed, 15000);
-      document.head.append(script);
-    }
-    initializePlayer();
-  </script>
-</body>
-</html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><title>morning.briefing · 13.12.2026</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1119;--panel:#111d29;--ink:#f2f6fa;--muted:#a9bacb;--accent:#78dccc;font:16px/1.5 system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}main{max-width:1180px;padding:24px clamp(14px,3vw,40px) 36px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}h1{font-size:clamp(1.35rem,3vw,2rem);letter-spacing:-.055em;margin:0}header span,.muted{color:var(--muted);font-size:.85rem}header strong{color:var(--accent);font-weight:500;letter-spacing:.1em;font-size:.73rem}#stage{aspect-ratio:16/9;position:relative;background:#03070b;border-radius:12px;overflow:hidden;isolation:isolate}#videoPane,#slide{position:absolute;inset:0}#videoPane{display:grid;place-items:center}#videoPane iframe{width:100%;height:100%;border:0}#slide{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(18px,4vw,48px);background:linear-gradient(125deg,#142c40,#0e1721 68%)}#slide[hidden],#videoPane[hidden],#chart[hidden],#hero[hidden]{display:none}#hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38;z-index:-1}#slide.has-image{background:linear-gradient(0deg,#080d16 5%,#0d16254d 85%)}#eyebrow{font-size:clamp(.65rem,1.3vw,.9rem);color:var(--accent);font-weight:700;letter-spacing:.12em}#slideTitle{font-size:clamp(1.45rem,5vw,3.8rem);line-height:1.04;letter-spacing:-.04em;margin:.4rem 0;max-width:90%}#slideText{color:#d7e4f0;font-size:clamp(.8rem,2vw,1.25rem);max-width:80%;margin:0}.chart{display:flex;gap:8px;margin:12px 0 6px}.market{flex:1;background:#192b39;padding:clamp(8px,2vw,20px);border-radius:8px}.market small{display:block;color:#aabed0}.market b{font-size:clamp(1.15rem,4vw,2.4rem);font-variant-numeric:tabular-nums}.market i{display:block;height:5px;border-radius:3px;margin-top:8px;background:#67d8b8}.market.negative i{background:#ff9696}.market.negative b{color:#ffb1b1}.market.positive b{color:#8ce9cb}#info{min-height:110px;padding:14px 0 12px;display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:start}#info h2{margin:0;font-size:clamp(1.05rem,2vw,1.5rem);letter-spacing:-.02em}#note{margin:2px 0 0;color:#bdcbd8;font-size:.9rem;max-width:840px}a{color:var(--accent)}#source{font-size:.75rem;max-width:240px;text-align:right}#chapters{display:flex;gap:3px;align-items:stretch;margin-top:5px}#chapters button{flex-basis:0;min-width:0;background:none;color:var(--muted);border:0;padding:0;text-align:left;overflow:hidden;cursor:pointer}#chapters button i{height:5px;display:block;background:#2c3d4d;border-radius:3px;margin-bottom:6px;overflow:hidden}#chapters button i b{height:100%;display:block;background:var(--accent);width:0}#chapters button span{font-size:clamp(.56rem,1.5vw,.8rem);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#chapters button[aria-current=true]{color:var(--ink)}#seek{width:100%;margin:9px 0 0;accent-color:var(--accent);cursor:pointer}#controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}button,select{font:inherit;border:1px solid #324657;border-radius:7px;background:#152331;color:var(--ink);padding:8px 12px;cursor:pointer}button:disabled,select:disabled{opacity:.5;cursor:default}#play{background:var(--accent);border-color:var(--accent);color:#08221e;font-weight:700;min-width:110px}#position{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;margin-left:auto}#status{font-size:.83rem;color:var(--muted);min-height:1.6em;margin-top:7px}details{border-top:1px solid #263747;margin-top:18px;padding-top:12px;color:var(--muted);font-size:.85rem}summary{cursor:pointer}#sources li{margin:.5rem 0}#voice{max-width:210px}#stage:fullscreen{border-radius:0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:600px){main{padding-top:14px}#info{grid-template-columns:1fr;min-height:130px}#source{text-align:left;max-width:none}#controls{gap:5px}#controls button,#controls select{font-size:.8rem;padding:7px 9px}#voice{max-width:140px}#position{margin-left:0}#slideText{max-width:100%}}
+</style></head>
+<body><main><header><div><strong>DAILY EDITION</strong><h1>morning.briefing</h1></div><span>Sonntag · 13. Dezember 2026</span></header>
+<section id="stage" aria-label="Nachrichtensendung"><div id="videoPane"><span id="mount">Player wird vorbereitet …</span></div><div id="slide" hidden><img id="hero" hidden alt=""><div id="eyebrow"></div><h2 id="slideTitle"></h2><p id="slideText"></p><div id="chart" class="chart" hidden></div></div></section>
+<div id="info"><div><h2 id="headline"></h2><p id="note"></p></div><a id="source" target="_blank" rel="noopener noreferrer"></a></div>
+<nav id="chapters" aria-label="Kapitel"></nav><input id="seek" type="range" min="0" max="881" value="0" step="1" aria-label="Position in der Sendung">
+<div id="controls"><button id="play" disabled>▶ Play</button><button id="back" title="15 Sekunden zurück" disabled>−15 s</button><button id="next" title="15 Sekunden vor" disabled>+15 s</button><label class="muted" for="speed">Tempo</label><select id="speed"><option>.75</option><option selected value="1">1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="1.75">1,75×</option><option value="2">2×</option></select><button id="full">Vollbild</button><output id="position">00:00 / 14:41</output></div><div id="status" role="status">YouTube wird automatisch vorbereitet.</div>
+<details><summary>Quellen, Sprache und Hinweise</summary><p>Die Sendung enthält eingebettete Originalvideos und eigene redaktionelle Einordnungen. Bei englischen Beiträgen wird die deutsche Untertitelsprache angefordert; YouTube entscheidet über Verfügbarkeit. Keine vollständige Synchronisation. Die Moderationsdauer ist geschätzt. Nicht einbettbare Beiträge werden übersprungen; die Gesamtdauer kann sich ändern.</p><label for="voice">Deutsche Sprecherstimme: </label><select id="voice"><option value="">Automatisch</option></select><ul id="sources"></ul></details></main>
+<script>
+"use strict";
+const scenes=[{"group":"Deutschland","kind":"video","id":"-zu8VuogGzY","start":15,"d":120,"title":"Deutschland · Nachrichtenüberblick","source":"tagesschau · 12.12.2026","note":"Originalausgabe vom Samstagabend. Ausschnitt ab 00:15.","url":"https://www.youtube.com/watch?v=-zu8VuogGzY","lang":"de"},{"group":"Welt","kind":"brief","d":24,"title":"Weltpolitik vor dem G20","eyebrow":"WELT · SONNTAG","text":"Ukraine · Europa · Welthandel","say":"International richtet sich der Blick auf die Aussicht auf eine befristete Waffenruhe in der Ukraine und den G zwanzig Gipfel in Miami. Die nächsten Berichte zeigen die europäische und die internationale Perspektive. Im Anschluss geht es um Kanadas neues Handelsabkommen mit Indien.","image":"2k24Kzkn5AU","source":"Euronews / AP · 12.–13.12.","url":"https://de.euronews.com/video/2026/12/13/nachrichten-des-tages-13-dezember-2026-morgenausgabe"},{"group":"Welt","kind":"video","id":"2k24Kzkn5AU","start":66,"d":85,"title":"Europa und Ukraine","source":"Euronews Deutsch · 13.12.2026","note":"Morgenausgabe: europäische Reaktionen auf die angekündigte Waffenruhe und Entwicklungen in Spanien.","url":"https://www.youtube.com/watch?v=2k24Kzkn5AU","lang":"de"},{"group":"Welt","kind":"video","id":"kZuYeAxr6Z4","start":233,"d":75,"title":"G20 in Miami","source":"Bloomberg Television · 12.12.2026","note":"Der Gipfel beginnt am Montag. Handel, internationale Konflikte und KI zählen zu den Themen. Originalton Englisch; deutsche Untertitel angefordert.","url":"https://www.youtube.com/watch?v=kZuYeAxr6Z4&t=233s","lang":"en"},{"group":"Welt","kind":"video","id":"nXlXm7qTzVY","start":0,"d":60,"title":"Kanada und Indien: Handelsabkommen","source":"CBC News · 12.12.2026","note":"Die Verhandlungen sind abgeschlossen. Nach kanadischen Angaben sollen Zölle auf 95 % des bilateralen Handels reduziert oder abgeschafft werden. Das Abkommen ist noch nicht mit seinem Inkrafttreten gleichzusetzen.","url":"https://www.youtube.com/watch?v=nXlXm7qTzVY","lang":"en"},{"group":"KI","kind":"brief","d":38,"title":"KI wird zum Produktionswerkzeug","eyebrow":"KÜNSTLICHE INTELLIGENZ","text":"GPT-6.3 Astra · Rechenleistung · Wettbewerb","say":"OpenAI hat am Freitag GPT sechs Punkt drei Astra vorgestellt. Der gestaffelte Rollout in Work und Codex soll vor allem bei anspruchsvoller Softwareentwicklung, visueller Gestaltung und längeren Analysen Fortschritte bringen. Das ist zunächst eine Herstellerankündigung, keine unabhängige Bestätigung sämtlicher Leistungsversprechen. Gleichzeitig wächst die Bedeutung der Infrastruktur: Chips, Energieversorgung und Exportregeln beeinflussen, welche KI-Systeme überhaupt betrieben werden können. Im nächsten Beitrag sehen wir die Vorstellung des neuen Modells und danach einen Bericht über Nvidia.","image":"DqJv5m-Tr6s","source":"OpenAI · Versionshinweise, 11.12.2026","url":"https://help-lb.openai.com/de-de/articles/9624314-model-release-notes"},{"group":"KI","kind":"video","id":"DqJv5m-Tr6s","start":0,"d":35,"title":"GPT-6.3 Astra – Originalvorstellung","source":"OpenAI · 11.12.2026","note":"Herstellerpräsentation. Aussagen über Fähigkeiten sind als Herstellerangaben einzuordnen.","url":"https://www.youtube.com/watch?v=DqJv5m-Tr6s","lang":"en"},{"group":"KI","kind":"video","id":"kZuYeAxr6Z4","start":1156,"d":65,"title":"Nvidia und Chip-Exportkontrollen","source":"Bloomberg Television · 12.12.2026","note":"Bloomberg berichtet über Maßnahmen zur Nachverfolgung von Chips vor dem Hintergrund der Spannungen mit China.","url":"https://www.youtube.com/watch?v=kZuYeAxr6Z4&t=1156s","lang":"en"},{"group":"Finanzen","kind":"brief","d":36,"title":"Wall Street: Erholung nach Verlusten","eyebrow":"MARKTÜBERBLICK · 11. DEZEMBER","text":"Freitagsschluss · Tagesveränderung","say":"Da heute Sonntag ist, beziehen sich die Marktdaten auf Freitag. Der Nasdaq gewann eins Komma null neun Prozent, der S und P fünfhundert null Komma achtundzwanzig Prozent. Der Dow Jones verlor null Komma einunddreißig Prozent. Trotz der Erholung beendeten alle drei Indizes die Woche im Minus. Reuters nennt Unsicherheit über KI Investitionen und die weitere Zinspolitik als wichtige Faktoren. Der nächste Originalbericht zeigt die Lage während des Handelstages; danach folgt die Einordnung vom Samstag.","chart":[["Nasdaq","+1,09 %",1.09],["S&P 500","+0,28 %",0.28],["Dow Jones","−0,31 %",-0.31]],"source":"Reuters · 11.12., aktualisiert 12.12.2026","url":"https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"},{"group":"Finanzen","kind":"video","id":"uwi_wq1Polg","start":14,"d":95,"title":"Börsen unter Druck – Freitagmorgen","source":"Bloomberg Television · 11.12.2026","note":"Momentaufnahme vor Handelsschluss, nicht die Schlusskurse. Technologieaktien, Öl und die Flucht in sicherere Anlagen.","url":"https://www.youtube.com/watch?v=uwi_wq1Polg&t=14s","lang":"en"},{"group":"Finanzen","kind":"video","id":"kZuYeAxr6Z4","start":7037,"d":60,"title":"Was die Erholung für die Märkte bedeutet","source":"Bloomberg Television · 12.12.2026","note":"Wochenendeinordnung: Erholung nach dem Ausverkauf, anhaltende KI- und Cyberrisiken.","url":"https://www.youtube.com/watch?v=kZuYeAxr6Z4&t=7037s","lang":"en"},{"group":"Technik","kind":"brief","d":30,"title":"Smart Home: Dezember-Update","eyebrow":"TECHNOLOGIE · SMART HOME","text":"Home Assistant 2026.12.2 · Sicherheitsupdate","say":"Home Assistant hat nach der Veröffentlichung der Dezember-Version ein wichtiges Sicherheitsupdate bereitgestellt. Version zweitausendsechsundzwanzig Punkt zwölf Punkt zwei behebt kritische Schwachstellen in einer verwendeten Python Bibliothek. Die Dezember-Ausgabe bringt darüber hinaus Verbesserungen beim KI Assistenten und der Kameraansicht. Die folgenden Originalausschnitte stammen von der offiziellen Vorstellung am zweiten Dezember. Sie zeigen Funktionen der Monatsversion, nicht das Sicherheitsupdate selbst.","image":"mTs3nH1O5zc","source":"Home Assistant · Dezember-Release und Sicherheitshinweis","url":"https://www.home-assistant.io/blog/"},{"group":"Technik","kind":"video","id":"mTs3nH1O5zc","start":3092,"d":90,"title":"Home Assistant · KI-Assistent und MCP","source":"Home Assistant · 02.12.2026 · Monatsrückblick","note":"Originalvorstellung der erweiterten KI-Integration. Die Funktionen gehören zur Dezember-Version.","url":"https://www.youtube.com/watch?v=mTs3nH1O5zc&t=3092s","lang":"en"},{"group":"Technik","kind":"video","id":"mTs3nH1O5zc","start":3689,"d":50,"title":"Home Assistant · neuer Kameraplayer","source":"Home Assistant · 02.12.2026 · Monatsrückblick","note":"Offizielle Demonstration eines einheitlicheren Kameraplayers.","url":"https://www.youtube.com/watch?v=mTs3nH1O5zc&t=3689s","lang":"en"},{"group":"Ausblick","kind":"brief","d":18,"title":"Was morgen wichtig wird","eyebrow":"TAGESAUSBLICK · 14. DEZEMBER","text":"G20 · Börsenstart · KI-Infrastruktur","say":"Am Montag beginnt der G zwanzig Gipfel in Miami. Nach dem volatilen Börsenfreitag richtet sich der Blick außerdem auf den neuen Handelsstart und weitere Nachrichten aus der KI Branche. Damit endet die Sonntagsausgabe von Morning Briefing.","source":"Associated Press · 12.12.2026","url":"https://apnews.com/article/2fae2c5c166e7c91132910f8aaa9356c"}];
+const total=scenes.reduce((a,s)=>a+s.d,0);let sum=0;scenes.forEach(s=>{s.at=sum;sum+=s.d});
+const $=id=>document.getElementById(id);
+const fmt=t=>String(Math.floor(t/60)).padStart(2,"0")+":"+String(Math.floor(t%60)).padStart(2,"0");
+let player,ready=false,started=false,running=false,finished=false,idx=0,elapsed=0,waiting=false,rate=1,token=0,deadline=0,briefStart=0,briefBase=0,mode="video",firstCued=true,scrubbing=false;
+let voices=[],utterance=null;
+const synth=window.speechSynthesis;
+function getVoices(){voices=synth?.getVoices()||[];let selected=$("voice").value;let german=voices.filter(v=>/^de[-_]/i.test(v.lang)||v.lang==="de");$("voice").replaceChildren(new Option("Automatisch",""),...german.map(v=>new Option(v.name,v.voiceURI)));if(german.some(v=>v.voiceURI===selected))$("voice").value=selected}
+if(synth){getVoices();synth.addEventListener("voiceschanged",getVoices)}
+function pickVoice(){const german=voices.filter(v=>/^de[-_]/i.test(v.lang)||v.lang==="de");return german.find(v=>v.voiceURI===$("voice").value)||german.find(v=>/premium|enhanced|erweitert|natural|siri/i.test(v.name))||german.find(v=>v.lang==="de-DE")||german[0]}
+const groups=[];scenes.forEach((s,i)=>{let g=groups[groups.length-1];if(!g||g.name!==s.group){g={name:s.group,at:s.at,d:0,index:i};groups.push(g)}g.d+=s.d});
+groups.forEach(g=>{const b=document.createElement("button"),line=document.createElement("i"),fill=document.createElement("b"),label=document.createElement("span");b.style.flexGrow=g.d;label.textContent=g.name;line.append(fill);b.append(line,label);b.title=fmt(g.at)+" · "+g.name;b.addEventListener("click",()=>jump(g.at));$("chapters").append(b);g.b=b;g.fill=fill});
+const seen=new Set();scenes.forEach(s=>{if(seen.has(s.url))return;seen.add(s.url);let li=document.createElement("li"),a=document.createElement("a");a.href=s.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=s.source+" – "+s.title;li.append(a);$("sources").append(li)});
+function position(){const t=Math.min(total,scenes[idx].at+elapsed);if(!scrubbing)$("seek").value=t;$("position").value=fmt(t)+" / "+fmt(total);groups.forEach(g=>{g.fill.style.width=(Math.max(0,Math.min(1,(t-g.at)/g.d))*100)+"%";g.b.setAttribute("aria-current",String(scenes[idx].group===g.name))})}
+function info(s){$("headline").textContent=s.title;$("note").textContent=s.note||s.text||"";$("source").textContent=s.source;$("source").href=s.url}
+function status(s){$("status").textContent=s}
+function showBrief(s){$("videoPane").hidden=true;$("slide").hidden=false;$("eyebrow").textContent=s.eyebrow||s.group;$("slideTitle").textContent=s.title;$("slideText").textContent=s.text||s.note||"";const hero=$("hero");hero.hidden=true;$("slide").classList.remove("has-image");hero.onload=null;hero.onerror=null;hero.removeAttribute("src");if(s.image){const cur=token;hero.onload=()=>{if(cur===token&&hero.naturalWidth>=1000){hero.hidden=false;$("slide").classList.add("has-image")}};hero.onerror=()=>{hero.hidden=true};hero.src="https://i.ytimg.com/vi/"+s.image+"/maxresdefault.jpg"}const chart=$("chart");chart.hidden=!s.chart;chart.replaceChildren();if(s.chart)s.chart.forEach(([name,value,n])=>{let cell=document.createElement("div");cell.className="market "+(n<0?"negative":"positive");let a=document.createElement("small"),b=document.createElement("b"),bar=document.createElement("i");a.textContent=name;b.textContent=value;bar.style.width=Math.max(12,Math.abs(n)/1.09*100)+"%";cell.append(a,b,bar);chart.append(cell)})}
+function stopSpeech(){if(synth){if(utterance){utterance.onend=null;utterance.onerror=null;utterance.onstart=null;}synth.cancel()}utterance=null}
+function briefRun(){const s=scenes[idx],my=token;stopSpeech();briefBase=elapsed;briefStart=performance.now();deadline=briefStart+(s.d-elapsed)*1000/rate;let words=(s.say||"").split(/\s+/);let text=words.slice(Math.floor(words.length*elapsed/s.d)).join(" ");if(!text||!synth||!window.SpeechSynthesisUtterance)return;const u=new SpeechSynthesisUtterance(text);utterance=u;u.lang="de-DE";u.rate=rate;const v=pickVoice();if(v)u.voice=v;u.onstart=()=>{if(my!==token||!running)return;briefStart=performance.now();deadline=briefStart+Math.max(12000,(s.d-elapsed)*2200/rate)};u.onend=()=>{if(my===token&&running&&mode==="brief")advance()};u.onerror=()=>{if(my===token&&running&&mode==="brief"){utterance=null;deadline=performance.now()+Math.max(2000,(s.d-elapsed)*1000/rate);status("Moderationstext · Systemstimme nicht verfügbar")}};synth.speak(u)}
+function startScene(i,offset=0){token++;stopSpeech();idx=i;elapsed=Math.max(0,Math.min(scenes[i].d-.1,offset));started=true;finished=false;running=true;const s=scenes[idx];mode=s.kind;info(s);position();$("play").textContent="Ⅱ Pause";waiting=false;
+if(s.kind==="brief"){try{player.pauseVideo()}catch{}showBrief(s);status("Deutsche Einordnung");briefRun();return}
+$("slide").hidden=true;$("videoPane").hidden=false;waiting=true;deadline=performance.now()+18000;status("Lädt · "+s.title);if(firstCued&&i===0&&offset===0){firstCued=false;player.playVideo()}else{firstCued=false;player.loadVideoById({videoId:s.id,startSeconds:s.start+elapsed,endSeconds:s.start+s.d})}}
+function advance(){if(!running||finished)return;token++;waiting=true;stopSpeech();if(idx+1<scenes.length){startScene(idx+1);return}finished=true;running=false;waiting=false;elapsed=scenes[idx].d;try{player.pauseVideo()}catch{}position();$("play").textContent="↻ Wiederholen";status("Sendung beendet.")}
+function unavailable(message){if(!running||finished||mode!=="video")return;const s=scenes[idx];token++;waiting=false;mode="skip";try{player.pauseVideo()}catch{}showBrief({title:"Beitrag nicht verfügbar",eyebrow:s.source,text:message});status("Automatischer Wechsel zum nächsten Beitrag.");deadline=performance.now()+4500/rate}
+function jump(t){if(!ready)return;const target=Math.max(0,Math.min(total-.1,t));let i=scenes.findIndex(s=>target<s.at+s.d);startScene(i,target-scenes[i].at)}
+function pause(){running=false;waiting=false;token++;if(mode==="video"){try{player.pauseVideo()}catch{}}else stopSpeech();$("play").textContent="▶ Fortsetzen";status("Pausiert")}
+$("play").addEventListener("click",()=>{if(!ready)return;if(!started||finished){startScene(0);return}if(running){pause();return}if(mode==="video"){running=true;waiting=true;deadline=performance.now()+18000;status("Wird fortgesetzt");$("play").textContent="Ⅱ Pause";player.playVideo()}else if(mode==="brief"){running=true;token++;$("play").textContent="Ⅱ Pause";briefRun()}else{running=true;advance()}});
+$("back").onclick=()=>jump(scenes[idx].at+elapsed-15);$("next").onclick=()=>jump(scenes[idx].at+elapsed+15);$("seek").addEventListener("input",()=>{scrubbing=true;$("position").value=fmt(Number($("seek").value))+" / "+fmt(total)});$("seek").addEventListener("change",()=>{scrubbing=false;jump(Number($("seek").value))});
+$("speed").onchange=()=>{rate=Number($("speed").value);if(mode==="video"&&ready){applyRate()}else if(mode==="brief"&&running){token++;briefRun()}};
+function applyRate(){let rates=player.getAvailablePlaybackRates()||[1];const chosen=rates.reduce((a,b)=>Math.abs(a-rate)<=Math.abs(b-rate)?a:b,1);player.setPlaybackRate(chosen);if(chosen!==rate)status("Dieser Beitrag unterstützt "+chosen+"×; gewünschtes Tempo "+rate+"× bleibt für folgende Beiträge gespeichert.")}
+$("full").onclick=()=>{if(document.fullscreenElement){document.exitFullscreen?.();return}const el=$("stage");if(el.requestFullscreen)el.requestFullscreen().catch(()=>status("Vollbild wird vom Browser nicht unterstützt."));else if(el.webkitRequestFullscreen)el.webkitRequestFullscreen();else status("Nutze die Vollbildfunktion des YouTube-Players.")};
+function onStateChange({data}){if(!started||finished||mode!=="video"||!running)return;const s=scenes[idx];const id=player.getVideoData()?.video_id;if(id&&id!==s.id)return;if(data===YT.PlayerState.PLAYING){if(player.getCurrentTime()<s.start+elapsed-2&&waiting)return;waiting=false;applyRate();if(s.lang==="en"){try{player.setOption("captions","track",{languageCode:"de"})}catch{}}status("Originalvideo · "+s.source+(s.lang==="en"?" · Deutsch: Untertitel soweit verfügbar":""))}else if(data===YT.PlayerState.ENDED&&!waiting){advance()}else if(data===YT.PlayerState.PAUSED&&!waiting){if(player.getCurrentTime()>=s.start+s.d-.4)advance();else{running=false;$("play").textContent="▶ Fortsetzen";status("Pausiert")}}}
+setInterval(()=>{if(!running||finished||!started)return;const s=scenes[idx],now=performance.now();if(mode==="video"){if(waiting){if(now>deadline)unavailable("YouTube hat den Beitrag nicht rechtzeitig gestartet.");return}let t=player.getCurrentTime()-s.start;if(Number.isFinite(t)){elapsed=Math.min(s.d,Math.max(0,t));position()}if(t>=s.d-.1)advance()}else if(mode==="brief"){elapsed=Math.min(s.d-.1,briefBase+(now-briefStart)*rate/1000);position();if(now>deadline)advance()}else if(mode==="skip"&&now>deadline)advance()},100);
+info(scenes[0]);position();$("seek").disabled=true;
+function init(){let timer;window.onYouTubeIframeAPIReady=()=>{const f=document.createElement("iframe");f.id="youtube";f.title="YouTube Originalvideo";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";const s=scenes[0];f.src="https://www.youtube-nocookie.com/embed/"+s.id+"?enablejsapi=1&playsinline=1&rel=0&hl=de&cc_lang_pref=de&cc_load_policy=1&start="+s.start+"&end="+(s.start+s.d)+"&origin="+encodeURIComponent(location.origin);$("mount").replaceWith(f);player=new YT.Player(f.id,{events:{onReady(){clearTimeout(timer);ready=true;player.cueVideoById({videoId:s.id,startSeconds:s.start,endSeconds:s.start+s.d});["play","back","next","seek"].forEach(id=>$(id).disabled=false);status("Bereit · Einmal Play drücken.");},onStateChange,onPlaybackRateChange(){},onAutoplayBlocked(){if(running&&mode==="video"){pause();status("Browser blockiert den automatischen Start mit Ton. Fortsetzen oder automatische Wiedergabe erlauben.")}},onError({data}){if(started&&running)unavailable("YouTube-Fehler "+data+".");else status("Erster Beitrag meldet Fehler "+data+". Play versucht die Wiedergabe erneut.")}}})};const script=document.createElement("script");script.src="https://www.youtube.com/iframe_api";script.onerror=()=>status("YouTube konnte nicht geladen werden. Bitte Seite neu laden.");timer=setTimeout(()=>{if(!ready)status("YouTube-Player konnte nicht initialisiert werden. Bitte Seite neu laden.")},18000);document.head.append(script)}init();
+</script></body></html>
