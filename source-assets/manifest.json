@@ -1,0 +1,1010 @@
+{
+  "voice": "de_DE-thorsten-high",
+  "scenes": [
+    {
+      "audio": "source-assets/thorsten-00.mp3",
+      "duration": 26.288,
+      "marks": [
+        {
+          "at": 0,
+          "end": 0.662,
+          "text": "Guten Morgen."
+        },
+        {
+          "at": 0.752,
+          "end": 3.236,
+          "text": "Heute ist Sonntag, der dreizehnte Dezember."
+        },
+        {
+          "at": 3.326,
+          "end": 9.294,
+          "text": "In der kommenden Woche stehen der Gipfel der zwanzig großen Wirtschaftsnationen und wichtige Notenbanktermine an."
+        },
+        {
+          "at": 9.384,
+          "end": 13.714,
+          "text": "Neue Entwicklungen in der künstlichen Intelligenz sorgen erneut für Diskussionen."
+        },
+        {
+          "at": 13.804,
+          "end": 16.184,
+          "text": "In Deutschland wechselt heute der Bahnfahrplan."
+        },
+        {
+          "at": 16.274,
+          "end": 24.494,
+          "text": "Außerdem werfen wir einen Blick auf die neuesten Bilder des Roman Weltraumteleskops und ein wichtiges Sicherheitsupdate für Smart Home Systeme."
+        },
+        {
+          "at": 24.584,
+          "end": 26.198,
+          "text": "Willkommen zum Morning Briefing."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-01.mp3",
+      "duration": 35.379,
+      "marks": [
+        {
+          "at": 0,
+          "end": 5.039,
+          "text": "Morgen und am Dienstag treffen sich die Staats- und Regierungschefs der G zwanzig in Florida."
+        },
+        {
+          "at": 5.129,
+          "end": 7.195,
+          "text": "Die Vereinigten Staaten sind Gastgeber."
+        },
+        {
+          "at": 7.285,
+          "end": 12.846,
+          "text": "Auf der Agenda stehen unter anderem Fragen des internationalen Handels und der künstlichen Intelligenz."
+        },
+        {
+          "at": 12.936,
+          "end": 17.046,
+          "text": "Besonders beobachtet wird das Verhältnis zwischen Washington und Peking."
+        },
+        {
+          "at": 17.136,
+          "end": 20.492,
+          "text": "Ein Gipfel ist keine Garantie für verbindliche Vereinbarungen."
+        },
+        {
+          "at": 20.582,
+          "end": 28.256,
+          "text": "Relevant ist deshalb nicht nur, was einzelne Regierungen ankündigen, sondern auch, welche gemeinsamen Beschlüsse tatsächlich veröffentlicht werden."
+        },
+        {
+          "at": 28.346,
+          "end": 35.289,
+          "text": "Für Unternehmen können die Gespräche Hinweise auf den künftigen Kurs bei Zöllen, Lieferketten und Technologieexporten geben."
+        }
+      ],
+      "photos": [
+        "miami",
+        "miami2"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-02.mp3",
+      "duration": 30.775,
+      "marks": [
+        {
+          "at": 0,
+          "end": 8.127,
+          "text": "Am Sonntagmorgen meldet die Tagesschau unter Berufung auf Donald Trump, dass der russische Präsident Wladimir Putin virtuell am Gipfel teilnehmen soll."
+        },
+        {
+          "at": 8.217,
+          "end": 14.243,
+          "text": "Das ist zunächst eine Aussage des amerikanischen Präsidenten und keine unabhängig bestätigte Teilnahme."
+        },
+        {
+          "at": 14.333,
+          "end": 20.579,
+          "text": "Im Mittelpunkt der Aufmerksamkeit dürfte auch stehen, ob sich die Gesprächsformate auf den Krieg in der Ukraine auswirken."
+        },
+        {
+          "at": 20.669,
+          "end": 23.919,
+          "text": "Eine Ankündigung von Gesprächen ist dabei noch kein Ergebnis."
+        },
+        {
+          "at": 24.009,
+          "end": 30.685,
+          "text": "Für die Einordnung ist es wichtig, zwischen der Teilnahme an einem Gipfel, möglichen Verhandlungen und verbindlichen Zusagen zu unterscheiden."
+        }
+      ],
+      "photos": [
+        "trump"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-03.mp3",
+      "duration": 25.539,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.377,
+          "text": "Auch die Europäische Kommission beschäftigt sich mit der weiteren Finanzierung der Ukraine."
+        },
+        {
+          "at": 4.467,
+          "end": 13.685,
+          "text": "Bei der Presseunterrichtung am Freitag ging es um den Zusammenhang zwischen europäischen Hilfen, dem Programm des Internationalen Währungsfonds und dem mehrjährigen EU Haushalt."
+        },
+        {
+          "at": 13.775,
+          "end": 17.99,
+          "text": "Die Kommission erklärte, weitere Gespräche mit den Mitgliedstaaten führen zu wollen."
+        },
+        {
+          "at": 18.08,
+          "end": 22.004,
+          "text": "Die Aufnahme des Kommissionsgebäudes dient nur der örtlichen Einordnung."
+        },
+        {
+          "at": 22.094,
+          "end": 25.449,
+          "text": "Das aktuelle Originalbriefing ist bei den Quellen verlinkt."
+        }
+      ],
+      "photos": [
+        "eu"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-04.mp3",
+      "duration": 32.871,
+      "marks": [
+        {
+          "at": 0,
+          "end": 2.705,
+          "text": "In Deutschland gilt ab heute der neue Fahrplan der Bahn."
+        },
+        {
+          "at": 2.795,
+          "end": 7.648,
+          "text": "Wer regelmäßig mit dem Zug unterwegs ist, sollte die gewohnten Verbindungen neu prüfen."
+        },
+        {
+          "at": 7.738,
+          "end": 15.157,
+          "text": "Fahrplanänderungen können neue Reisemöglichkeiten bringen, zugleich aber auch Umleitungen, geänderte Abfahrtszeiten oder Ersatzverkehr."
+        },
+        {
+          "at": 15.247,
+          "end": 20.297,
+          "text": "Die Tagesschau weist darauf hin, dass neben dem neuen Angebot zahlreiche Bauarbeiten anstehen."
+        },
+        {
+          "at": 20.387,
+          "end": 26.389,
+          "text": "Gerade bei Umstiegen lohnt es sich daher, nicht nur den ersten Zug, sondern die gesamte Reisekette zu kontrollieren."
+        },
+        {
+          "at": 26.479,
+          "end": 30.311,
+          "text": "Auch bereits geplante Fahrten können von Baustellen betroffen sein."
+        },
+        {
+          "at": 30.401,
+          "end": 32.781,
+          "text": "Die genauen Auswirkungen sind streckenabhängig."
+        }
+      ],
+      "photos": [
+        "train",
+        "train2"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-05.mp3",
+      "duration": 30.311,
+      "marks": [
+        {
+          "at": 0,
+          "end": 8.348,
+          "text": "Weitere Meldungen aus dem Sonntagsarchiv: In Deutschland hat die Linke nach der Wahl des Ministerpräsidenten in Sachsen-Anhalt einen Plan zum Umgang mit der AfD beschlossen."
+        },
+        {
+          "at": 8.438,
+          "end": 14.637,
+          "text": "In Israel berichtet die Tagesschau über Proteste nach dem Amtsantritt des neuen Ministerpräsidenten Eisenkot."
+        },
+        {
+          "at": 14.727,
+          "end": 21.415,
+          "text": "In Serbien wird nach Explosionen in einer Sprengstofffabrik die Ursache untersucht; das Land trauert um die Betroffenen."
+        },
+        {
+          "at": 21.505,
+          "end": 25.104,
+          "text": "In allen drei Fällen dürfte sich die Nachrichtenlage weiterentwickeln."
+        },
+        {
+          "at": 25.194,
+          "end": 30.221,
+          "text": "Einzelheiten und neue Meldungen lassen sich über die verlinkte Tagesübersicht nachlesen."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-06.mp3",
+      "duration": 36.159,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.122,
+          "text": "OpenAI hat am Freitag GPT sechs Punkt drei Astra veröffentlicht."
+        },
+        {
+          "at": 4.212,
+          "end": 12.698,
+          "text": "Im Änderungsprotokoll der Programmierschnittstelle nennt der Anbieter komplexe Softwareentwicklung, visuelle Gestaltung und Recherche als Anwendungsbereiche."
+        },
+        {
+          "at": 12.788,
+          "end": 18.117,
+          "text": "Das Modell ist für anspruchsvollere Aufgaben gedacht, nicht unbedingt für jede einfache Alltagsfrage."
+        },
+        {
+          "at": 18.207,
+          "end": 24.001,
+          "text": "Die entscheidende Frage für Anwender ist, ob der zusätzliche Aufwand tatsächlich zu besseren Ergebnissen führt."
+        },
+        {
+          "at": 24.091,
+          "end": 32.589,
+          "text": "Bei umfangreichen Projekten zählen dabei nicht nur die Antworten, sondern auch Fehlerquoten, die Zahl der nötigen Korrekturen und der gesamte Ressourcenverbrauch."
+        },
+        {
+          "at": 32.679,
+          "end": 36.069,
+          "text": "Die Herstellerankündigung allein beantwortet diese Fragen noch nicht."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-07.mp3",
+      "duration": 40.06,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.76,
+          "text": "Zu einem neuen KI Modell gehören auch Untersuchungen seiner Grenzen und Risiken."
+        },
+        {
+          "at": 4.85,
+          "end": 9.03,
+          "text": "OpenAI hat dazu eine eigene Sicherheitsdokumentation veröffentlicht."
+        },
+        {
+          "at": 9.12,
+          "end": 16.794,
+          "text": "Für die Praxis bedeutet das: Eine bessere Modellleistung ersetzt weder die Überprüfung von Fakten noch eine sorgfältige Kontrolle von Aktionen."
+        },
+        {
+          "at": 16.884,
+          "end": 25.649,
+          "text": "Wer einen Agenten mit Dateien, E-Mails oder einem Softwareprojekt verbindet, sollte Schreibrechte bewusst vergeben und wichtige Änderungen nachvollziehbar protokollieren."
+        },
+        {
+          "at": 25.739,
+          "end": 32.334,
+          "text": "Für automatisierte Nachrichtenproduktionen ist das besonders relevant, weil das Modell selbständig Quellen auswählt."
+        },
+        {
+          "at": 32.424,
+          "end": 39.97,
+          "text": "Der Qualitätsmaßstab ist dann nicht die Menge gefundener Artikel, sondern die Relevanz, Aktualität und Verlässlichkeit der finalen Ausgabe."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-08.mp3",
+      "duration": 28.566,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.481,
+          "text": "An den Finanzmärkten betrachten wir am Sonntag die zuletzt abgeschlossene Handelswoche."
+        },
+        {
+          "at": 4.571,
+          "end": 11.27,
+          "text": "Der DAX steht laut der Börsenübersicht der Tagesschau bei fünfundzwanzigtausenddreihundertfünfzehn Komma sechs Punkten."
+        },
+        {
+          "at": 11.36,
+          "end": 15.296,
+          "text": "Das entspricht einem Tagesverlust von eins Komma dreizehn Prozent am Freitag."
+        },
+        {
+          "at": 15.386,
+          "end": 17.453,
+          "text": "Es ist kein aktueller Sonntagskurs."
+        },
+        {
+          "at": 17.543,
+          "end": 20.852,
+          "text": "Einzelne Kursschwankungen erklären noch keinen langfristigen Trend."
+        },
+        {
+          "at": 20.941,
+          "end": 28.476,
+          "text": "Deshalb ist für den Wochenstart wichtig, welche Nachrichten bereits in den Kursen enthalten sind und welche neuen Daten in den kommenden Tagen hinzukommen."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-09.mp3",
+      "duration": 21.452,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.063,
+          "text": "In den Vereinigten Staaten erholten sich die Technologieaktien am Freitag."
+        },
+        {
+          "at": 4.153,
+          "end": 10.864,
+          "text": "Der Nasdaq gewann eins Komma null neun Prozent, der S und P fünfhundert null Komma achtundzwanzig Prozent."
+        },
+        {
+          "at": 10.954,
+          "end": 14.309,
+          "text": "Der Dow Jones sank um rund null Komma einunddreißig Prozent."
+        },
+        {
+          "at": 14.399,
+          "end": 17.104,
+          "text": "Auf Wochensicht lagen alle drei Indizes im Minus."
+        },
+        {
+          "at": 17.194,
+          "end": 21.362,
+          "text": "Die Grafik zeigt die tatsächlichen Tagesveränderungen und keine Prognose."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-10.mp3",
+      "duration": 33.501,
+      "marks": [
+        {
+          "at": 0,
+          "end": 8.499,
+          "text": "Reuters meldet für die Woche bis zum neunten Dezember einen erheblichen Zufluss in Geldmarktfonds von rund dreiunddreißig Komma sechs Milliarden US Dollar."
+        },
+        {
+          "at": 8.588,
+          "end": 13.325,
+          "text": "Bei globalen Anleihefonds verzeichnet der Bericht dagegen einen Abfluss von rund zwei Milliarden."
+        },
+        {
+          "at": 13.415,
+          "end": 16.596,
+          "text": "Auch Schwellenländer Aktienfonds gaben Kapital ab."
+        },
+        {
+          "at": 16.686,
+          "end": 23.351,
+          "text": "Als Hintergrund nennt Reuters die Unsicherheit über KI Investitionen und den weiteren Zinskurs in den Vereinigten Staaten."
+        },
+        {
+          "at": 23.441,
+          "end": 27.423,
+          "text": "Solche Kapitalflüsse helfen, die Stimmung an den Märkten einzuordnen."
+        },
+        {
+          "at": 27.513,
+          "end": 33.411,
+          "text": "Sie sind jedoch weder eine Garantie für fallende Aktienkurse noch eine Prognose für die nächsten Handelstage."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-11.mp3",
+      "duration": 28.264,
+      "marks": [
+        {
+          "at": 0,
+          "end": 3.889,
+          "text": "Bei den Notenbanken spielt auch die Inflation eine zentrale Rolle."
+        },
+        {
+          "at": 3.979,
+          "end": 10.574,
+          "text": "Eurostat schätzt die Jahresteuerung im Euroraum für November auf drei Komma sieben Prozent, nach vier Prozent im Oktober."
+        },
+        {
+          "at": 10.664,
+          "end": 18.361,
+          "text": "Die Originalgrafik zeigt vor allem den starken Beitrag der Energiepreise: Diese lagen achtzehn Komma eins Prozent über dem Vorjahresmonat."
+        },
+        {
+          "at": 18.451,
+          "end": 21.47,
+          "text": "Dienstleistungen verteuerten sich um drei Komma eins Prozent."
+        },
+        {
+          "at": 21.56,
+          "end": 23.87,
+          "text": "Es handelt sich um eine vorläufige Schätzung."
+        },
+        {
+          "at": 23.96,
+          "end": 28.175,
+          "text": "Die vollständigen Novemberdaten sind für den siebzehnten Dezember angekündigt."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-12.mp3",
+      "duration": 35.007,
+      "marks": [
+        {
+          "at": 0,
+          "end": 2.763,
+          "text": "Die kommende Woche ist für Anleger besonders interessant."
+        },
+        {
+          "at": 2.853,
+          "end": 6.847,
+          "text": "Reuters verweist auf anstehende Ergebnisse von Micron und Oracle."
+        },
+        {
+          "at": 6.937,
+          "end": 11.372,
+          "text": "Beide Unternehmen stehen in unterschiedlichen Teilen des KI Infrastrukturgeschäfts."
+        },
+        {
+          "at": 11.462,
+          "end": 19.148,
+          "text": "Bei den Berichten wird es nicht nur um Umsatzwachstum gehen, sondern auch um Investitionen, Finanzierung und Erwartungen für die kommenden Quartale."
+        },
+        {
+          "at": 19.238,
+          "end": 24.335,
+          "text": "Gleichzeitig stehen Sitzungen mehrerer Notenbanken an, darunter die Europäische Zentralbank."
+        },
+        {
+          "at": 24.424,
+          "end": 30.949,
+          "text": "Zinsentscheidungen können die Bewertung von Unternehmen beeinflussen, insbesondere wenn sie stark von zukünftigen Gewinnen abhängen."
+        },
+        {
+          "at": 31.039,
+          "end": 34.917,
+          "text": "Die Ergebnisse dieser Termine liegen zum jetzigen Zeitpunkt noch nicht vor."
+        }
+      ],
+      "photos": [
+        "ecb"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-13.mp3",
+      "duration": 38.179,
+      "marks": [
+        {
+          "at": 0,
+          "end": 5.143,
+          "text": "Home Assistant hat auf eine kritische Sicherheitslücke in der Python Bibliothek orjson reagiert."
+        },
+        {
+          "at": 5.233,
+          "end": 11.654,
+          "text": "Das Projekt empfiehlt, mindestens auf Version zweitausendsechsundzwanzig Punkt zwölf Punkt zwei zu aktualisieren."
+        },
+        {
+          "at": 11.743,
+          "end": 19.453,
+          "text": "Nach Angaben des Teams gibt es bislang keine Hinweise darauf, dass die Schwachstellen in einer Home Assistant Installation ausgenutzt wurden."
+        },
+        {
+          "at": 19.542,
+          "end": 25.266,
+          "text": "Als Vorsichtsmaßnahme hat der Cloud Anbieter den Fernzugriff älterer betroffener Versionen eingeschränkt."
+        },
+        {
+          "at": 25.356,
+          "end": 32.136,
+          "text": "Wer eine eigene Installation betreibt, sollte deshalb die installierte Version prüfen und die offiziellen Updatehinweise beachten."
+        },
+        {
+          "at": 32.226,
+          "end": 38.089,
+          "text": "Die Meldung betrifft das zugrunde liegende Softwarepaket und nicht nur einzelne Smart Home Geräte."
+        }
+      ],
+      "photos": []
+    },
+    {
+      "audio": "source-assets/thorsten-14.mp3",
+      "duration": 35.17,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.957,
+          "text": "Neben der Sicherheitskorrektur enthält die Dezember Version zahlreiche funktionale Neuerungen."
+        },
+        {
+          "at": 5.047,
+          "end": 10.307,
+          "text": "Dazu gehören Verbesserungen der Kameraansicht, der Sprachassistenz und des Energie Dashboards."
+        },
+        {
+          "at": 10.397,
+          "end": 15.505,
+          "text": "Interessant ist die Entwicklung hin zu einer einheitlicheren Bedienung sehr unterschiedlicher Geräte."
+        },
+        {
+          "at": 15.595,
+          "end": 21.191,
+          "text": "Eine neue Oberfläche ist allerdings nicht automatisch ein Grund, eine stabile Installation umzustellen."
+        },
+        {
+          "at": 21.281,
+          "end": 25.716,
+          "text": "Es lohnt sich, Funktionsupdates von dringenden Sicherheitsupdates zu unterscheiden."
+        },
+        {
+          "at": 25.806,
+          "end": 29.707,
+          "text": "Neue experimentelle Funktionen können zunächst separat getestet werden."
+        },
+        {
+          "at": 29.797,
+          "end": 35.08,
+          "text": "Sicherheitskorrekturen sollte man dagegen nach den Empfehlungen des Herstellers zeitnah einspielen."
+        }
+      ],
+      "photos": [
+        "ha"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-15.mp3",
+      "duration": 25.423,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.156,
+          "text": "Die NASA hat diese Woche erste Ergebnisse der Mission IMAP vorgestellt."
+        },
+        {
+          "at": 4.246,
+          "end": 9.25,
+          "text": "Sie untersucht den Übergang zwischen dem Einflussbereich der Sonne und dem interstellaren Raum."
+        },
+        {
+          "at": 9.34,
+          "end": 15.157,
+          "text": "Die Daten deuten auf eine bisher nicht ausreichend verstandene Struktur an der äußeren Grenze dieses Bereichs hin."
+        },
+        {
+          "at": 15.247,
+          "end": 20.204,
+          "text": "Diese Originalvisualisierung zeigt eine wissenschaftliche Modellrechnung, keine Kameraaufnahme."
+        },
+        {
+          "at": 20.294,
+          "end": 25.333,
+          "text": "Die dargestellten Farben machen Eigenschaften des Plasmas und der Sonnenwindströmungen sichtbar."
+        }
+      ],
+      "photos": [
+        "imap"
+      ],
+      "video": "studio-assets/video-15.mp4"
+    },
+    {
+      "audio": "source-assets/thorsten-16.mp3",
+      "duration": 32.374,
+      "marks": [
+        {
+          "at": 0,
+          "end": 5.027,
+          "text": "In einer weiteren NASA Visualisierung wird die räumliche Entwicklung dieser Strukturen deutlich."
+        },
+        {
+          "at": 5.117,
+          "end": 8.902,
+          "text": "Der schnelle und der langsamere Sonnenwind können miteinander wechselwirken."
+        },
+        {
+          "at": 8.992,
+          "end": 14.391,
+          "text": "Die Wissenschaftler vermuten, dass sich dabei Wirbel bilden, die sich bis an den Rand der Heliosphäre auswirken."
+        },
+        {
+          "at": 14.481,
+          "end": 19.415,
+          "text": "Ob diese Erklärung sämtliche beobachteten Details trifft, müssen weitere Messungen zeigen."
+        },
+        {
+          "at": 19.505,
+          "end": 23.057,
+          "text": "Das Interessante an IMAP ist deshalb nicht nur die einzelne Entdeckung."
+        },
+        {
+          "at": 23.147,
+          "end": 32.284,
+          "text": "Die Mission ermöglicht es auch, Veränderungen über längere Zeiträume zu verfolgen und damit theoretische Modelle der Umgebung unseres Sonnensystems besser zu prüfen."
+        }
+      ],
+      "photos": [
+        "imap2",
+        "imap"
+      ],
+      "video": "studio-assets/video-16.mp4"
+    },
+    {
+      "audio": "source-assets/thorsten-17.mp3",
+      "duration": 30.015,
+      "marks": [
+        {
+          "at": 0,
+          "end": 5.724,
+          "text": "Einen weiteren wissenschaftlichen Meilenstein meldet die NASA beim Nancy Grace Roman Weltraumteleskop."
+        },
+        {
+          "at": 5.814,
+          "end": 9.97,
+          "text": "Am siebten Dezember wurden sieben erste wissenschaftliche Ansichten veröffentlicht."
+        },
+        {
+          "at": 10.06,
+          "end": 13.346,
+          "text": "Die hier gezeigte Animation illustriert das Teleskop selbst."
+        },
+        {
+          "at": 13.436,
+          "end": 17.383,
+          "text": "Die anschließend gezeigten Bilder sind dagegen tatsächlich neue Beobachtungen."
+        },
+        {
+          "at": 17.473,
+          "end": 21.119,
+          "text": "Roman kombiniert einen großen Himmelsausschnitt mit hoher Auflösung."
+        },
+        {
+          "at": 21.209,
+          "end": 25.075,
+          "text": "Damit können großflächige Beobachtungen deutlich schneller durchgeführt werden."
+        },
+        {
+          "at": 25.165,
+          "end": 29.925,
+          "text": "Das eröffnet neue Möglichkeiten, Veränderungen im Universum systematisch zu erfassen."
+        }
+      ],
+      "photos": [
+        "roman"
+      ],
+      "video": "studio-assets/video-17.mp4"
+    },
+    {
+      "audio": "source-assets/thorsten-18.mp3",
+      "duration": 31.562,
+      "marks": [
+        {
+          "at": 0,
+          "end": 4.725,
+          "text": "Das Bild des Zentrums unserer Milchstraße ist ein besonders anschauliches Beispiel."
+        },
+        {
+          "at": 4.815,
+          "end": 11.247,
+          "text": "Laut NASA enthält das aus achtundzwanzig Bildfeldern zusammengesetzte Mosaik etwa dreihundert Millionen Sterne."
+        },
+        {
+          "at": 11.337,
+          "end": 15.575,
+          "text": "In diesem Gebiet soll Roman künftig nach zeitlichen Helligkeitsveränderungen suchen."
+        },
+        {
+          "at": 15.665,
+          "end": 23.13,
+          "text": "Solche Beobachtungen können unter anderem Hinweise auf Planeten und andere Objekte liefern, die sich nicht einfach direkt fotografieren lassen."
+        },
+        {
+          "at": 23.22,
+          "end": 26.738,
+          "text": "Hier sehen wir einen Ausschnitt aus dem veröffentlichten Originalbild."
+        },
+        {
+          "at": 26.828,
+          "end": 31.472,
+          "text": "Die sichtbaren Strukturen sind also nicht von einer generativen KI erfunden worden."
+        }
+      ],
+      "photos": [
+        "milky"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-19.mp3",
+      "duration": 29.661,
+      "marks": [
+        {
+          "at": 0,
+          "end": 6.281,
+          "text": "Auch im Orionnebel zeigt Roman eine große Region, in der Sterne und möglicherweise Planetensysteme entstehen."
+        },
+        {
+          "at": 6.371,
+          "end": 9.645,
+          "text": "Das veröffentlichte Bild wurde aus acht Bildfeldern zusammengesetzt."
+        },
+        {
+          "at": 9.735,
+          "end": 13.926,
+          "text": "Die NASA berichtet, dass die Aufnahmen innerhalb von zehn Stunden entstanden sind."
+        },
+        {
+          "at": 14.016,
+          "end": 25.104,
+          "text": "Wichtig ist dabei die Verbindung aus großem Sichtfeld und hoher Detailtiefe: Forschende erhalten nicht nur Einzelansichten, sondern auch Informationen über den räumlichen Zusammenhang verschiedener Entwicklungsstadien."
+        },
+        {
+          "at": 25.194,
+          "end": 29.571,
+          "text": "Solche Beobachtungen sind eine Grundlage für weitere wissenschaftliche Auswertungen."
+        }
+      ],
+      "photos": [
+        "orion"
+      ]
+    },
+    {
+      "audio": "source-assets/thorsten-20.mp3",
+      "duration": 27.336,
+      "marks": [
+        {
+          "at": 0,
+          "end": 1.95,
+          "text": "Zum Abschluss der Blick nach vorn."
+        },
+        {
+          "at": 2.04,
+          "end": 10.075,
+          "text": "Die politischen Gespräche in Miami, die kommenden Notenbanktermine und die Geschäftszahlen wichtiger Technologieunternehmen dürften die Nachrichtenlage der Woche prägen."
+        },
+        {
+          "at": 10.165,
+          "end": 16.329,
+          "text": "In Deutschland beginnt der neue Bahnfahrplan, und beim Smart Home ist ein aktuelles Sicherheitsupdate zu beachten."
+        },
+        {
+          "at": 16.419,
+          "end": 19.345,
+          "text": "Damit endet diese Ausgabe von Morning Briefing."
+        },
+        {
+          "at": 19.435,
+          "end": 25.24,
+          "text": "Alle verwendeten Quellen und die Herkunft der Originalbilder und Videos findest du direkt unter dem Player."
+        },
+        {
+          "at": 25.33,
+          "end": 27.246,
+          "text": "Einen guten Start in die neue Woche."
+        }
+      ],
+      "photos": []
+    }
+  ],
+  "sources": {
+    "https://www.tagesschau.de/archiv/allemeldungen?datum=2026-12-13": {
+      "file": "source-assets/c543c163bc02.png",
+      "title": "13. Dezember 2026",
+      "url": "https://www.tagesschau.de/archiv/allemeldungen?datum=2026-12-13",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/": {
+      "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+      "kind": "Quellenlink (kein Screenshot)"
+    },
+    "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html": {
+      "file": "source-assets/07a39109d8fb.png",
+      "title": "Treffen in Florida\nPutin soll virtuell am G20-Gipfel teilnehmen",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://audiovisual.ec.europa.eu/de/media/video/I-299436": {
+      "url": "https://audiovisual.ec.europa.eu/de/media/video/I-299436",
+      "kind": "Quellenlink (kein Screenshot)"
+    },
+    "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html": {
+      "file": "source-assets/1990ff60ca6f.png",
+      "title": "Neue Verbindungen und Baustellen\nWas sich mit dem Fahrplanwechsel bei der Bahn ändert",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2": {
+      "file": "source-assets/aa4a3497ada9.png",
+      "title": "Changelog",
+      "url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview": {
+      "file": "source-assets/75c5587c6576.png",
+      "title": "GPT-6.3 Astra System Card",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://ard-customer.vwd.com/tagesschau/dax-index-846900/": {
+      "url": "https://ard-customer.vwd.com/tagesschau/dax-index-846900/",
+      "kind": "Quellenlink (kein Screenshot)"
+    },
+    "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/": {
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "kind": "Quellenlink (kein Screenshot)"
+    },
+    "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/": {
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
+      "kind": "Quellenlink (kein Screenshot)"
+    },
+    "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap": {
+      "file": "source-assets/5a8f7bd05828.png",
+      "title": "Euro area annual inflation down to 3.7%",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/": {
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
+      "kind": "Quellenlink (kein Screenshot)"
+    },
+    "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/": {
+      "file": "source-assets/1c17f50e626d.png",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://www.home-assistant.io/blog/2026/12/02/release-202612/": {
+      "file": "source-assets/5ee0de8d8012.png",
+      "title": "2026.12: Under cover 🪟",
+      "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://svs.gsfc.nasa.gov/5693/": {
+      "file": "source-assets/c9101ebdf702.png",
+      "title": "“Filament” Structure Found at Solar System’s Edge with NASA’s IMAP",
+      "url": "https://svs.gsfc.nasa.gov/5693/",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    },
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/": {
+      "file": "source-assets/72edb7483c9e.png",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "kind": "Original-Webseitenüberschrift (Ausschnitt)"
+    }
+  },
+  "media": {
+    "miami": {
+      "file": "studio-assets/miami.jpg",
+      "width": 1280,
+      "height": 812
+    },
+    "miami2": {
+      "file": "studio-assets/miami2.jpg",
+      "width": 1920,
+      "height": 473
+    },
+    "trump": {
+      "file": "studio-assets/trump.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "eu": {
+      "file": "studio-assets/eu.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    "train": {
+      "file": "studio-assets/train.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "train2": {
+      "file": "studio-assets/train2.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "berlin": {
+      "file": "studio-assets/berlin.jpg",
+      "width": 1280,
+      "height": 780
+    },
+    "rack": {
+      "file": "studio-assets/rack.jpg",
+      "width": 957,
+      "height": 1440
+    },
+    "exchange": {
+      "file": "studio-assets/exchange.jpg",
+      "width": 1280,
+      "height": 607
+    },
+    "ecb": {
+      "file": "studio-assets/ecb.jpg",
+      "width": 840,
+      "height": 1440
+    },
+    "ha": {
+      "file": "studio-assets/ha.jpg",
+      "width": 1280,
+      "height": 740
+    },
+    "milky": {
+      "file": "studio-assets/milky.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "orion": {
+      "file": "studio-assets/orion.jpg",
+      "width": 960,
+      "height": 539
+    },
+    "roman": {
+      "file": "studio-assets/roman.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    "imap": {
+      "file": "studio-assets/imap.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "imap2": {
+      "file": "studio-assets/imap2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    "inflation": {
+      "file": "studio-assets/inflation.jpg",
+      "width": 1000,
+      "height": 668
+    }
+  },
+  "errors": [
+    {
+      "source": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+      "error": "HTTP 401"
+    },
+    {
+      "source": "https://audiovisual.ec.europa.eu/de/media/video/I-299436",
+      "error": "Locator.wait_for: Timeout 6000ms exceeded.\nCall log:\n  - waiting for locator(\"main h1, article h1, h1\").visible.first to be visible\n"
+    },
+    {
+      "source": "https://ard-customer.vwd.com/tagesschau/dax-index-846900/",
+      "error": "Locator.wait_for: Timeout 6000ms exceeded.\nCall log:\n  - waiting for locator(\"main h1, article h1, h1\").visible.first to be visible\n"
+    },
+    {
+      "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "error": "HTTP 401"
+    },
+    {
+      "source": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
+      "error": "HTTP 401"
+    },
+    {
+      "source": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
+      "error": "HTTP 401"
+    }
+  ],
+  "duration": 653.892
+}
