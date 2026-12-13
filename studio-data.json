@@ -112,6 +112,14 @@
       "credit": "NASA Scientific Visualization Studio · Heliosphäre, Modellvisualisierung",
       "license": "NASA / public domain",
       "width": 1920
+    },
+    "inflation": {
+      "url": "https://ec.europa.eu/eurostat/documents/2995521/24673273/2-01122026-ap-en-image-0001.png?t=1796052173998",
+      "page": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "credit": "Eurostat · Originalgrafik vom 01.12.2026 · CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1000,
+      "kind": "chart"
     }
   },
   "scenes": [
@@ -450,6 +458,54 @@
     },
     {
       "g": "Finanzen",
+      "title": "Inflation im Euroraum",
+      "tag": "EUROSTAT · SCHÄTZUNG 01.12.",
+      "big": "3,7 %",
+      "source": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "credit": "Eurostat · Schnellschätzung November 2026",
+      "say": "Bei den Notenbanken spielt auch die Inflation eine zentrale Rolle. Eurostat schätzt die Jahresteuerung im Euroraum für November auf drei Komma sieben Prozent, nach vier Prozent im Oktober. Die Originalgrafik zeigt vor allem den starken Beitrag der Energiepreise: Diese lagen achtzehn Komma eins Prozent über dem Vorjahresmonat. Dienstleistungen verteuerten sich um drei Komma eins Prozent. Es handelt sich um eine vorläufige Schätzung. Die vollständigen Novemberdaten sind für den siebzehnten Dezember angekündigt.",
+      "d": 33,
+      "photos": [
+        "ecb"
+      ],
+      "originalChart": "inflation",
+      "chartTitle": "Inflation · Euroraum",
+      "chartUnit": "%",
+      "chart": [
+        [
+          "Jun.",
+          2.8
+        ],
+        [
+          "Jul.",
+          2.9
+        ],
+        [
+          "Aug.",
+          3.2
+        ],
+        [
+          "Sep.",
+          3.8
+        ],
+        [
+          "Okt.",
+          4
+        ],
+        [
+          "Nov.*",
+          3.7
+        ]
+      ],
+      "chartType": "line",
+      "cues": [
+        "Schnellschätzung November",
+        "Energie +18,1 %",
+        "Dienstleistungen +3,1 %"
+      ]
+    },
+    {
+      "g": "Finanzen",
       "title": "Die Börsenwoche voraus",
       "tag": "KALENDER · 14.–18.12.",
       "big": "Zinsen & KI-Zahlen",
@@ -694,6 +750,16 @@
         "Roman: Sieben erste Bilder",
         "Das Zentrum der Milchstraße",
         "Orionnebel in neuer Detailtiefe"
+      ]
+    },
+    {
+      "key": "eurostat-news",
+      "source": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "selector": "h1",
+      "credit": "Eurostat · Original-Webseitenüberschrift · CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "scenes": [
+        "Inflation im Euroraum"
       ]
     }
   ]
