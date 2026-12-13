@@ -1,4 +1,5 @@
-import io, json, pathlib, subprocess, tempfile, wave, shutil
+import io, json, pathlib, subprocess, tempfile, wave, shutil, time
+import imageio_ffmpeg
 import requests
 from PIL import Image, ImageOps
 try:
@@ -24,13 +25,23 @@ def download(url, dest, max_bytes=150*1024*1024):
                 if count > max_bytes: raise ValueError("file too large")
                 file.write(chunk)
 def run(*cmd):
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=180)
+    if cmd[0]=="ffmpeg": cmd=(shutil.which("ffmpeg") or imageio_ffmpeg.get_ffmpeg_exe(),*cmd[1:])
+    p=subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=180)
+    if p.returncode: raise RuntimeError(p.stderr.decode("utf-8","replace")[-800:])
 with tempfile.TemporaryDirectory() as temp:
     temp=pathlib.Path(temp)
     for key, meta in data["media"].items():
         try:
             raw=temp/"download"
-            download(meta["url"], raw, 50*1024*1024)
+            try:
+                download(meta["url"], raw, 50*1024*1024)
+            except requests.HTTPError as error:
+                if meta.get("alternateUrl"):
+                    download(meta["alternateUrl"],raw,50*1024*1024)
+                else:
+                    raise
+            finally:
+                time.sleep(1.5)
             with Image.open(raw) as image:
                 image=ImageOps.exif_transpose(image).convert("RGB")
                 image.thumbnail((1920,1440), Image.Resampling.LANCZOS)
@@ -51,7 +62,9 @@ with tempfile.TemporaryDirectory() as temp:
         wav=temp/"speech.wav"
         with wave.open(str(wav),"wb") as f: voice.synthesize_wav(scene["say"],f)
         run("ffmpeg","-v","error","-y","-i",str(wav),"-codec:a","libmp3lame","-b:a","64k",str(audio))
-        seconds=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",str(audio)],text=True).strip())
+        with wave.open(str(wav),"rb") as f: seconds=f.getnframes()/f.getframerate()
+        if shutil.which("ffprobe"):
+            seconds=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",str(audio)],text=True).strip())
         rec={"audio":str(audio.relative_to(root)),"duration":round(seconds,3),"photos":[k for k in scene["photos"] if k in manifest["media"]]}
         if scene.get("video"):
             try:
