@@ -1,0 +1,68 @@
+name: Prepare Source Edition (one-shot)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/prepare-source-edition.yml'
+permissions:
+  contents: write
+concurrency:
+  group: prepare-source-edition
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local tools
+        run: |
+          python -m pip install 'piper-tts==1.3.0' requests playwright imageio-ffmpeg
+          python -m playwright install --with-deps chromium
+      - name: Synthesize Thorsten and capture source headlines
+        run: python tools/build-source-edition.py
+      - name: Test captions, real source images and audio in browser
+        run: |
+          python -m http.server 8765 > /tmp/briefing-server.log 2>&1 &
+          python - <<'PY'
+          import json,pathlib
+          from playwright.sync_api import sync_playwright
+          d=json.loads(pathlib.Path("source-edition-data.json").read_text())
+          m=json.loads(pathlib.Path("source-assets/manifest.json").read_text())
+          with sync_playwright() as p:
+              b=p.chromium.launch(headless=True)
+              page=b.new_page(viewport={"width":1440,"height":1080})
+              errors=[]
+              page.on("pageerror",lambda e: errors.append(str(e)))
+              page.goto("http://127.0.0.1:8765/quellenedition.html")
+              page.wait_for_function("!document.getElementById('play').disabled")
+              page.locator("#play").click()
+              page.wait_for_function("document.getElementById('audio').currentTime > 0.5")
+              assert page.locator("#caption").inner_text()==m["scenes"][0]["marks"][0]["text"]
+              page.locator("#speed").select_option("1.5")
+              assert page.locator("#audio").evaluate("(el)=>el.playbackRate")==1.5
+              page.locator("#cc").click()
+              assert page.locator("#caption").evaluate("(el)=>getComputedStyle(el).visibility")=="hidden"
+              page.locator("#cc").click()
+              page.locator("#play").click()
+              for i in [2,4,8,11,13,18]:
+                  t=sum(x["duration"] for x in m["scenes"][:i])+m["scenes"][i]["marks"][1]["at"]+.1
+                  page.evaluate("(t)=>{const a=document.querySelector('#seek');a.value=t;a.dispatchEvent(new Event('change'))}",t)
+                  page.wait_for_function("(t)=>document.getElementById('caption').textContent===t",arg=m["scenes"][i]["marks"][1]["text"])
+                  if m["sources"].get(d["scenes"][i]["source"],{}).get("file"):
+                      page.wait_for_function("document.getElementById('shot').naturalWidth>0 && !document.getElementById('shot').hidden")
+                  page.screenshot(path=f"source-assets/preview-{i:02}.png")
+              assert not errors,errors
+              print("BROWSER: real Thorsten playback, timing, captions, speed, chapter navigation and source views OK")
+              b.close()
+          PY
+      - name: Save separate edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source-assets
+          git diff --cached --quiet || git commit -m "Publish generated Thorsten narration and source evidence"
+          git push origin HEAD:main
