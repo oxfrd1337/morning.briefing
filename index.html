@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>morning.briefing · 30-Sekunden-Test</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #111827; color: #f8fafc; }
+    body { margin: 0; }
+    main { max-width: 860px; padding: 36px 20px; margin: auto; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.75rem); letter-spacing: -.05em; }
+    p { margin: .5rem 0 1rem; color: #cbd5e1; }
+    .player { display: grid; place-items: center; aspect-ratio: 16/9; min-height: 200px; background: #030712; }
+    .player iframe { width: 100%; height: 100%; border: 0; }
+    .controls, nav { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: 1rem; align-items: center; }
+    button, select { font: inherit; color: inherit; background: #233149; border: 1px solid #536986; border-radius: .4rem; padding: .5rem .75rem; }
+    button:not(:disabled), select:not(:disabled) { cursor: pointer; }
+    button[aria-current="true"], #load { background: #a5f3fc; color: #10233a; }
+    button:disabled, select:disabled { opacity: .55; }
+    button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #67e8f9; outline-offset: 3px; }
+    progress { width: 100%; accent-color: #67e8f9; display: block; }
+    a { color: #a5f3fc; }
+    h2 { font-size: 1rem; margin-bottom: .25rem; }
+    #position { display: block; text-align: right; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>morning.briefing</h1>
+    <p>30-Sekunden-Test mit zwei tagesschau-Ausgaben</p>
+    <div class="player">
+      <button id="load">YouTube-Player laden</button>
+    </div>
+    <p id="status" role="status">Beim Laden wird eine Verbindung zu YouTube hergestellt.</p>
+    <progress id="progress" max="30" value="0" aria-label="Fortschritt der Sendung"></progress>
+    <output id="position">00:00 / 00:30</output>
+    <div class="controls">
+      <button id="play" disabled>Starten</button>
+      <label for="speed">Tempo</label>
+      <select id="speed" disabled><option value="1">1×</option></select>
+    </div>
+    <h2>Kapitel</h2>
+    <nav id="chapters" aria-label="Kapitel der Testsendung"></nav>
+    <p>Originale auf YouTube <a href="https://www.youtube.com/watch?v=n_Y8ly4MMJ0">tagesschau vom 01.09.2026</a> ·
+      <a href="https://www.youtube.com/watch?v=3KlEfwc3aHI">tagesschau vom 23.06.2026</a></p>
+  </main>
+  <script>
+    "use strict";
+    const scenes = [
+      { videoId: "n_Y8ly4MMJ0", start: 22, title: "01.09. · Flughafen Leipzig/Halle" },
+      { videoId: "3KlEfwc3aHI", start: 15, title: "23.06. · Renten-Vorschläge" }
+    ];
+    const duration = 15;
+    const load = document.querySelector("#load");
+    const play = document.querySelector("#play");
+    const speed = document.querySelector("#speed");
+    const status = document.querySelector("#status");
+    const progress = document.querySelector("#progress");
+    const position = document.querySelector("#position");
+    let player;
+    let chapter = 0;
+    let ready = false;
+    let started = false;
+    let finished = false;
+    let failed = false;
+    let waitingForPlayback = false;
+    let preferredRate = 1;
+
+    const chapterButtons = scenes.map((scene, index) => {
+      const button = document.createElement("button");
+      button.textContent = "00:" + String(index * duration).padStart(2, "0") + " · " + scene.title;
+      button.disabled = true;
+      button.addEventListener("click", () => openChapter(index));
+      document.querySelector("#chapters").append(button);
+      return button;
+    });
+
+    function renderPosition(elapsed) {
+      progress.value = elapsed;
+      position.value = "00:" + String(Math.floor(elapsed)).padStart(2, "0") + " / 00:30";
+    }
+
+    function openChapter(index) {
+      chapter = index;
+      started = true;
+      finished = false;
+      failed = false;
+      waitingForPlayback = true;
+      chapterButtons.forEach((button, item) => button.setAttribute("aria-current", String(item === chapter)));
+      renderPosition(chapter * duration);
+      play.textContent = "Fortsetzen";
+      status.textContent = "Lädt · " + scenes[index].title;
+      const scene = scenes[index];
+      player.loadVideoById({ videoId: scene.videoId, startSeconds: scene.start, endSeconds: scene.start + duration });
+    }
+
+    function finishChapter() {
+      if (chapter + 1 < scenes.length) {
+        openChapter(chapter + 1);
+        return;
+      }
+      finished = true;
+      renderPosition(scenes.length * duration);
+      player.pauseVideo();
+      play.textContent = "Erneut abspielen";
+      status.textContent = "Test beendet";
+    }
+
+    function renderRates() {
+      const rates = player.getAvailablePlaybackRates() || [];
+      speed.replaceChildren(...rates.map(rate => new Option(String(rate).replace(".", ",") + "×", rate)));
+      speed.value = String(player.getPlaybackRate());
+      speed.disabled = rates.length < 2;
+    }
+
+    function onStateChange({ data }) {
+      if (finished || failed) return;
+      if (data === YT.PlayerState.PLAYING && !started) {
+        started = true;
+        waitingForPlayback = true;
+        chapterButtons[0].setAttribute("aria-current", "true");
+      }
+      if (data === YT.PlayerState.PLAYING && started) {
+        if (waitingForPlayback) {
+          waitingForPlayback = false;
+          renderRates();
+          if (player.getAvailablePlaybackRates().includes(preferredRate)) player.setPlaybackRate(preferredRate);
+        }
+        play.textContent = "Pausieren";
+        status.textContent = "Läuft · " + scenes[chapter].title;
+      } else if (data === YT.PlayerState.PAUSED && started && !waitingForPlayback) {
+        play.textContent = "Fortsetzen";
+        status.textContent = "Pausiert · " + scenes[chapter].title;
+      } else if (data === YT.PlayerState.ENDED && started && !waitingForPlayback) {
+        finishChapter();
+      }
+    }
+
+    play.addEventListener("click", () => {
+      if (!started || finished || failed) openChapter(failed ? chapter : 0);
+      else if (player.getPlayerState() === YT.PlayerState.PLAYING) player.pauseVideo();
+      else player.playVideo();
+    });
+
+    speed.addEventListener("change", () => {
+      preferredRate = Number(speed.value);
+      player.setPlaybackRate(preferredRate);
+      speed.value = String(player.getPlaybackRate());
+    });
+
+    window.setInterval(() => {
+      if (!ready || !started || finished || failed || waitingForPlayback ||
+          player.getPlayerState() !== YT.PlayerState.PLAYING) return;
+      const elapsed = player.getCurrentTime() - scenes[chapter].start;
+      if (elapsed >= duration) finishChapter();
+      else renderPosition(chapter * duration + Math.max(0, elapsed));
+    }, 100);
+
+    load.addEventListener("click", () => {
+      load.disabled = true;
+      status.textContent = "YouTube-Player wird geladen …";
+      const script = document.createElement("script");
+      let timeout;
+      function loadingFailed() {
+        if (ready) return;
+        status.textContent = "YouTube konnte nicht geladen werden. Lade die Seite erneut oder nutze die Links zu den Originalen.";
+      }
+      window.onYouTubeIframeAPIReady = () => {
+        const iframe = document.createElement("iframe");
+        iframe.id = "youtube";
+        iframe.title = "YouTube-Player für morning.briefing";
+        iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.src = "https://www.youtube-nocookie.com/embed/" + scenes[0].videoId +
+          "?enablejsapi=1&playsinline=1&rel=0&origin=" + encodeURIComponent(location.origin);
+        load.replaceWith(iframe);
+        player = new YT.Player(iframe.id, {
+          events: {
+            onReady() {
+              window.clearTimeout(timeout);
+              ready = true;
+              const { videoId, start } = scenes[0];
+              player.cueVideoById({ videoId, startSeconds: start, endSeconds: start + duration });
+              play.disabled = false;
+              chapterButtons.forEach(button => { button.disabled = false; });
+              status.textContent = "Bereit · Wähle Starten oder ein Kapitel.";
+            },
+            onStateChange,
+            onPlaybackRateChange() { renderRates(); },
+            onAutoplayBlocked() {
+              play.textContent = "Fortsetzen";
+              status.textContent = "Der Browser wartet auf einen Klick auf Fortsetzen.";
+            },
+            onError({ data }) {
+              failed = true;
+              play.textContent = "Erneut versuchen";
+              status.textContent = "YouTube-Wiedergabe fehlgeschlagen (Code " + data + "). Wähle ein Kapitel oder öffne das Original auf YouTube.";
+            }
+          }
+        });
+      };
+      script.src = "https://www.youtube.com/iframe_api";
+      script.addEventListener("error", loadingFailed);
+      timeout = window.setTimeout(loadingFailed, 15000);
+      document.head.append(script);
+    }, { once: true });
+  </script>
+</body>
+</html>
